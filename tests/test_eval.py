@@ -223,6 +223,7 @@ def test_one_failed_question_does_not_stop_the_run(tmp_path, newline):
 
     with patch("scripts.run_eval.store_chunks"), \
          patch("scripts.run_eval.get_qdrant_client"), \
+         patch("scripts.run_eval.verify_ingestion"), \
          patch("src.retriever.retrieve_chunks", side_effect=fake_retrieve), \
          patch("scripts.run_eval.rerank_chunks",
                return_value=[{**stored, "rerank_score": 0.9}]):

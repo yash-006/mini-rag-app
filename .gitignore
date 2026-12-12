@@ -30,3 +30,4 @@ evaluation/**/latency.json
 evaluation/**/results_rescored.*
 evaluation/local/
 evaluation/**/label_review.md
+evaluation/**/.embedding_cache.json*

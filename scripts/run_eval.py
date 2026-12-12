@@ -20,6 +20,7 @@ from pathlib import Path
 
 from qdrant_client import models
 
+from scripts.eval_ingest import RateLimiter, throttled_embeddings, verify_ingestion
 from src import generator, retriever, vector_store
 from src.clients import get_qdrant_client
 from src.document_loader import extract_text
@@ -683,11 +684,22 @@ def main(argv: list[str] | None = None) -> int:
                         help="re-score cached retrieval results, no API calls")
     parser.add_argument("--skip-ingest", action="store_true",
                         help="document is already stored; do not embed it again")
+    parser.add_argument("--embed-rpm", type=int, default=80,
+                        help="max chunks embedded per minute during ingestion")
+    parser.add_argument("--embed-batch", type=int, default=20,
+                        help="chunks per embedding request during ingestion")
+    parser.add_argument("--max-retries", type=int, default=5,
+                        help="retries per batch after a 429 error")
+    parser.add_argument("--max-retry-wait", type=float, default=120.0,
+                        help="give up if the API asks to wait longer (seconds)")
     parser.add_argument("--delay", type=float, default=4.0,
                         help="seconds to wait before each question (rate limits)")
     parser.add_argument("--cleanup", action="store_true",
                         help="delete the evaluation document from Qdrant afterwards")
     args = parser.parse_args(argv)
+
+    if args.embed_rpm < 1 or args.embed_batch < 1 or args.max_retries < 0:
+        parser.error("rate limit and retry settings must be positive")
 
     if args.rescore and (args.generate or args.cleanup or args.skip_ingest):
         parser.error("--rescore cannot be combined with live-run options")
@@ -740,9 +752,25 @@ def run(args: argparse.Namespace) -> int:
             print(f"Ingesting {document_name} ({len(chunks)} chunks) ...")
 
             try:
-                store_chunks(chunks, document_name)
+                with throttled_embeddings(
+                    output_dir / ".embedding_cache.json",
+                    RateLimiter(args.embed_rpm),
+                    args.embed_batch,
+                    args.max_retries,
+                    args.max_retry_wait,
+                ):
+                    store_chunks(chunks, document_name)
             except Exception as error:
                 sys.exit(f"Ingestion failed, nothing was evaluated: {error}")
+
+        try:
+            verify_ingestion(
+                get_qdrant_client(), args.collection, document_id, chunks
+            )
+        except Exception as error:
+            sys.exit(f"Document check failed, nothing was evaluated: {error}")
+
+        print(f"Verified {len(chunks)} stored chunks.")
 
         # Untimed warm-up, so client setup does not count as latency.
         try:
