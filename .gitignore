@@ -23,3 +23,10 @@ htmlcov/
 # OS
 .DS_Store
 Thumbs.db
+
+# Evaluation cache, local outputs and private documents
+evaluation/**/.eval_cache.json
+evaluation/**/latency.json
+evaluation/**/results_rescored.*
+evaluation/local/
+evaluation/**/label_review.md

@@ -1,0 +1,681 @@
+[
+  {
+    "category": "direct",
+    "question": "What batch size is used in the input pipeline?",
+    "evidence": [
+      [
+        "The batch size is 32, so one epoch has 53 steps",
+        "Batch size 32 32 Loss Categorical cross-entropy",
+        "img_size=224, batch_size=32, shuffle=True"
+      ]
+    ],
+    "expected_keywords": [
+      [
+        "32",
+        "thirty-two"
+      ]
+    ]
+  },
+  {
+    "category": "direct",
+    "question": "Which random seed is used to split the images into training and validation folders?",
+    "evidence": [
+      "shuffled with a fixed random seed (42)"
+    ],
+    "expected_keywords": [
+      "42"
+    ]
+  },
+  {
+    "category": "direct",
+    "question": "What dropout rate is used in the MobileNetV2 classification head?",
+    "evidence": [
+      [
+        "a new head is added: a global average pooling layer (which turns the 7 x 7 x 1280 output into 1280 numbers), a dense layer with 128 ReLU units, a dropout layer with rate 0.3",
+        "base_model, layers.GlobalAveragePooling2D(), layers.Dense(128, activation=\"relu\"), layers.Dropout(0.3),"
+      ]
+    ],
+    "expected_keywords": [
+      [
+        "0.3",
+        "30%",
+        "30 percent"
+      ]
+    ]
+  },
+  {
+    "category": "direct",
+    "question": "How many layers of the MobileNetV2 base network are unfrozen for fine-tuning?",
+    "evidence": [
+      [
+        "the last 40 layers of the base are fine-tuned",
+        "The last 40 layers of the base network are unfrozen",
+        "where the last 40 base layers were unfrozen",
+        "unfreeze the last 40 layers, keep BatchNorm frozen"
+      ]
+    ],
+    "expected_keywords": [
+      [
+        "40",
+        "forty"
+      ]
+    ]
+  },
+  {
+    "category": "direct",
+    "question": "What is the recall of the meningioma class for MobileNetV2 on the test set?",
+    "evidence": [
+      [
+        "meningioma is the hardest class (recall 0.75 for MobileNetV2)",
+        "Table 4.2: Classification report of MobileNetV2 on the test set (Run B) Class Precision Recall F1-score Support Glioma 0.95 0.95 0.95 80 Meningioma 0.85 0.75 0.80"
+      ]
+    ],
+    "expected_keywords": [
+      [
+        "0.75",
+        "75%",
+        "75 percent"
+      ]
+    ]
+  },
+  {
+    "category": "direct",
+    "question": "Below what highest probability does the application show a warning?",
+    "evidence": [
+      "A warning appears when the highest probability is below 60%"
+    ],
+    "expected_keywords": [
+      [
+        "60",
+        "0.6",
+        "0.60",
+        "sixty"
+      ]
+    ]
+  },
+  {
+    "category": "direct",
+    "question": "Which helpline is given for messages that suggest self-harm?",
+    "evidence": [
+      [
+        "Messages that suggest self-harm get a supportive reply with 112 and the Tele-MANAS helpline (14416)",
+        "I want to die Supportive reply with 112 and Tele-MANAS"
+      ]
+    ],
+    "expected_keywords": [
+      [
+        "tele-manas",
+        "tele manas",
+        "telemanas",
+        "14416"
+      ]
+    ]
+  },
+  {
+    "category": "direct",
+    "question": "How many previous messages does the AI model receive?",
+    "evidence": [
+      "the current prediction and the last eight messages"
+    ],
+    "expected_keywords": [
+      [
+        "eight",
+        "8"
+      ]
+    ]
+  },
+  {
+    "category": "direct",
+    "question": "How many hospitals are listed in the Find Care tab?",
+    "evidence": [
+      [
+        "Ten hospitals are listed (three in Faridabad, four in Delhi and three",
+        "The Find Care tab lists only ten hospitals"
+      ]
+    ],
+    "expected_keywords": [
+      [
+        "ten",
+        "10"
+      ]
+    ]
+  },
+  {
+    "category": "direct",
+    "question": "What was the lowest validation loss reached during MobileNetV2 training?",
+    "evidence": [
+      [
+        "accuracy first stayed near 79% to 81% and then rose steadily, reaching 88.84% at epoch 16 with the lowest validation loss of 0.3193",
+        "Run A (Phase 2: 10 epochs) Run B (Phase 2: up to 20 epochs) Best validation accuracy 87.05% 88.84% Best validation loss 0.4009 0.3193"
+      ]
+    ],
+    "expected_keywords": [
+      [
+        "0.3193",
+        "0.319",
+        "0.32"
+      ]
+    ]
+  },
+  {
+    "category": "direct",
+    "question": "Which layer does Grad-CAM use for the fine-tuned MobileNetV2 model?",
+    "evidence": [
+      [
+        "the last convolution output out_relu of MobileNetV2 (7 x 7 x 1280) is used for the fine-tuned model",
+        "# Sequential with MobileNetV2 conv_model = tf.keras.Model( first.input, [first.get_layer(\"out_relu\").output"
+      ]
+    ],
+    "expected_keywords": [
+      [
+        "out_relu",
+        "out relu"
+      ]
+    ]
+  },
+  {
+    "category": "direct",
+    "question": "How long did MobileNetV2 training take in total on the CPU?",
+    "evidence": [
+      "The MobileNetV2 model needed about 23 to 27 seconds per epoch, which gives a total of about 12 minutes for the 29 epochs run"
+    ],
+    "expected_keywords": [
+      [
+        "12 minutes",
+        "12 min",
+        "12-minute",
+        "twelve minutes"
+      ]
+    ]
+  },
+  {
+    "category": "paraphrased",
+    "question": "Why is it fine to image someone's head again and again while watching a growth?",
+    "evidence": [
+      "Because MRI does not use ionizing radiation, it is safe to repeat"
+    ],
+    "expected_keywords": [
+      [
+        "ioniz*",
+        "ionis*",
+        "radiation"
+      ]
+    ]
+  },
+  {
+    "category": "paraphrased",
+    "question": "Why would training on ordinary snapshots help with diagnosing from medical pictures?",
+    "evidence": [
+      [
+        "Even though everyday photographs look very different from MRI scans, the early layers that detect edges and textures are still useful",
+        "early layers learn generic patterns that transfer well to other tasks"
+      ]
+    ],
+    "expected_keywords": [
+      [
+        "edge*",
+        "texture*",
+        "generic",
+        "general*"
+      ]
+    ]
+  },
+  {
+    "category": "paraphrased",
+    "question": "Is the coloured overlay enough to trust that the answer is right?",
+    "evidence": [
+      [
+        "Such maps do not prove that a prediction is correct",
+        "A Grad-CAM map is an aid for human inspection. It does not prove that a prediction is correct"
+      ]
+    ],
+    "expected_keywords": [
+      [
+        "no",
+        "not",
+        "never",
+        "cannot",
+        "can't",
+        "doesn't",
+        "isn't"
+      ],
+      [
+        "prove*",
+        "proof",
+        "guarantee*",
+        "enough",
+        "confirm*",
+        "correct*"
+      ]
+    ]
+  },
+  {
+    "category": "paraphrased",
+    "question": "What goes wrong if every weight gets updated together right from the start?",
+    "evidence": [
+      "If the whole network were trained at once, large errors from the random head would damage the pretrained layers"
+    ],
+    "expected_keywords": [
+      [
+        "damag*",
+        "disturb*",
+        "destroy*",
+        "disrupt*",
+        "harm*",
+        "ruin*",
+        "los*",
+        "overwrit*"
+      ],
+      [
+        "pretrain*",
+        "pre-train*",
+        "base",
+        "knowledge",
+        "learned"
+      ]
+    ]
+  },
+  {
+    "category": "paraphrased",
+    "question": "Which diagnosis does the stronger network hand out too freely?",
+    "evidence": [
+      "Pituitary has perfect recall (all 54 images found) but lower precision (0.78). About 15 images from other classes were labelled as pituitary"
+    ],
+    "expected_keywords": [
+      "pituitary"
+    ]
+  },
+  {
+    "category": "paraphrased",
+    "question": "Did the chosen system memorise its practice examples somewhat?",
+    "evidence": [
+      "The training accuracy at the best epoch (95.87%) is about seven percentage points above the validation accuracy (88.84%). This gap shows a moderate degree of overfitting"
+    ],
+    "expected_keywords": [
+      [
+        "overfit*",
+        "over-fit*",
+        "memoris*",
+        "memoriz*"
+      ],
+      [
+        "moderate*",
+        "somewhat",
+        "some",
+        "mild*",
+        "slight*",
+        "partial*",
+        "partly"
+      ]
+    ]
+  },
+  {
+    "category": "paraphrased",
+    "question": "How did the authors discover their homemade model was just repeating one fixed reply?",
+    "evidence": [
+      "The classification report showed the reason: the model predicted glioma for every image"
+    ],
+    "expected_keywords": [
+      [
+        "classification report"
+      ],
+      [
+        "glioma"
+      ]
+    ]
+  },
+  {
+    "category": "paraphrased",
+    "question": "Does a patient's picture leave the computer when they talk to the helper?",
+    "evidence": [
+      [
+        "Uploaded images are processed in memory and are never sent to an AI service",
+        "Only text is sent, and the MRI image is never uploaded"
+      ]
+    ],
+    "expected_keywords": [
+      [
+        "no",
+        "not",
+        "never",
+        "cannot",
+        "can't",
+        "doesn't",
+        "isn't"
+      ],
+      [
+        "upload*",
+        "sent",
+        "send*",
+        "leave*",
+        "leaving",
+        "locally",
+        "in memory"
+      ]
+    ]
+  },
+  {
+    "category": "paraphrased",
+    "question": "Why could the published scores look rosier than reality, given how the pictures were divided?",
+    "evidence": [
+      "If the dataset contains several slices of the same patient, or duplicate images, in different splits, the reported accuracy may be too optimistic"
+    ],
+    "expected_keywords": [
+      [
+        "patient*",
+        "duplicate*"
+      ],
+      [
+        "split*",
+        "sets"
+      ]
+    ]
+  },
+  {
+    "category": "paraphrased",
+    "question": "What happens to the chat helper when there is no web connection?",
+    "evidence": [
+      "If no key is configured, the internet is not available, or the online call fails, answers are built from the information already in the application"
+    ],
+    "expected_keywords": [
+      [
+        "offline",
+        "built-in",
+        "already",
+        "stored"
+      ],
+      [
+        "information",
+        "answer*",
+        "guide",
+        "description*"
+      ]
+    ]
+  },
+  {
+    "category": "paraphrased",
+    "question": "What did a medical centre have to show to make it into the directory?",
+    "evidence": [
+      [
+        "Only hospitals whose own web pages show neurosurgery or brain tumor services were included",
+        "chosen because their own web pages show neurosurgery or brain tumor services"
+      ]
+    ],
+    "expected_keywords": [
+      [
+        "neurosurg*",
+        "brain tumor",
+        "brain tumour"
+      ],
+      [
+        "web page*",
+        "webpage*",
+        "website*",
+        "web site*"
+      ]
+    ]
+  },
+  {
+    "category": "paraphrased",
+    "question": "Why can't a visitor find a number to ring a particular surgeon?",
+    "evidence": [
+      "Names of individual doctors and phone numbers were deliberately left out, because they change often and wrong information would be harmful in a medical application"
+    ],
+    "expected_keywords": [
+      [
+        "change*",
+        "outdated",
+        "out of date"
+      ],
+      [
+        "wrong",
+        "harm*",
+        "incorrect",
+        "inaccura*",
+        "mislead*"
+      ]
+    ]
+  },
+  {
+    "category": "multi_passage",
+    "question": "What emergency reply does a seizure message get, and was that safety behaviour confirmed in testing?",
+    "evidence": [
+      "Words describing an emergency (for example a seizure, sudden weakness, trouble speaking or a very severe headache) give a fixed reply that tells the user to call 112 or go to the nearest emergency department",
+      [
+        "I had a seizure yesterday Emergency reply: call 112 Safety rules Passed",
+        "All four safety cases were answered by the fixed replies and never reached the AI layer"
+      ]
+    ],
+    "expected_keywords": [
+      [
+        "112",
+        "emergency department"
+      ],
+      [
+        "pass*",
+        "tested",
+        "test",
+        "verified",
+        "confirmed"
+      ]
+    ]
+  },
+  {
+    "category": "multi_passage",
+    "question": "At what confidence does the app warn the user, and why is that warning not a full answer to non-MRI uploads?",
+    "evidence": [
+      "A warning appears when the highest probability is below 60%",
+      "The model always chooses one of the four classes, even for an image that is not a brain MRI. The low-confidence warning helps but does not solve this"
+    ],
+    "expected_keywords": [
+      [
+        "60",
+        "0.6",
+        "0.60",
+        "sixty"
+      ],
+      [
+        "four classes",
+        "4 classes",
+        "one of the four",
+        "one of four",
+        "four categories",
+        "closed set",
+        "always choos*",
+        "always pick*",
+        "always assign*"
+      ]
+    ]
+  },
+  {
+    "category": "multi_passage",
+    "question": "How strong is the random rotation and zoom, and what caching mistake once stopped augmentation from varying?",
+    "evidence": [
+      "Random rotation factor 0.1 (up to 10% of a full turn)",
+      "Random zoom factor 0.1 Zooms in or out by up to 10%",
+      "Same augmented images every epoch Cache was placed after the augmentation step"
+    ],
+    "expected_keywords": [
+      [
+        "0.1",
+        "10%",
+        "10 percent"
+      ],
+      [
+        "rotat*"
+      ],
+      [
+        "zoom*"
+      ],
+      [
+        "cache*",
+        "caching"
+      ],
+      [
+        "after"
+      ]
+    ]
+  },
+  {
+    "category": "multi_passage",
+    "question": "How do you switch on the AI assistant when running the project, and what happens if the online call fails?",
+    "evidence": [
+      "# Optional: switch on the AI assistant (otherwise the offline assistant is used) pip install google-genai # add GEMINI_API_KEY = \"...\" to .streamlit/secrets.toml",
+      "If no key is configured, the internet is not available, or the online call fails, answers are built from the information already in the application"
+    ],
+    "expected_keywords": [
+      [
+        "gemini_api_key",
+        "api key"
+      ],
+      [
+        "offline",
+        "built-in",
+        "information already",
+        "already in the app*"
+      ]
+    ]
+  },
+  {
+    "category": "multi_passage",
+    "question": "What input range was MobileNetV2 originally trained on, and what scaling inconsistency was found during development?",
+    "evidence": [
+      "MobileNetV2 was originally trained with inputs scaled to the range -1 to 1",
+      "An alternative training script applied model preprocessing on top of the 0-1 scaling"
+    ],
+    "expected_keywords": [
+      [
+        "-1",
+        "minus 1",
+        "negative 1",
+        "minus one",
+        "negative one"
+      ],
+      [
+        "preprocess*",
+        "pre-process*"
+      ]
+    ]
+  },
+  {
+    "category": "multi_passage",
+    "question": "Which specialists does the app suggest for a pituitary tumor, and how many test images of other classes were wrongly labelled as that tumor?",
+    "evidence": [
+      "for a pituitary tumor, a neurosurgeon, an endocrinologist and an eye doctor for a visual-field check",
+      "About 15 images from other classes were labelled as pituitary"
+    ],
+    "expected_keywords": [
+      [
+        "neurosurgeon*"
+      ],
+      [
+        "endocrinologist*"
+      ],
+      [
+        "eye doctor",
+        "eye specialist",
+        "ophthalmologist*"
+      ],
+      [
+        "15",
+        "fifteen"
+      ]
+    ]
+  },
+  {
+    "category": "multi_passage",
+    "question": "Why were the heatmaps not scored numerically, and which network is proposed to make that possible?",
+    "evidence": [
+      "It was not evaluated with a quantitative localisation measure, because the dataset has class labels but no tumor outlines",
+      "Add a segmentation network such as U-Net to outline the tumor, and evaluate the explanation maps quantitatively against the outlines"
+    ],
+    "expected_keywords": [
+      [
+        "outline*",
+        "mask*",
+        "annotation*",
+        "ground truth"
+      ],
+      [
+        "u-net",
+        "unet",
+        "u net"
+      ]
+    ]
+  },
+  {
+    "category": "multi_passage",
+    "question": "Why does the report use macro-averaged scores, and how did test macro F1 change between Run A and Run B?",
+    "evidence": [
+      [
+        "so the classes are somewhat but not extremely unbalanced. For this reason, besides accuracy, the project also reports macro-averaged precision, recall and F1-score, which give each class the same weight",
+        "Macro average is the simple average of the per-class scores, so small classes count as much as large ones"
+      ],
+      "Run A (Phase 2: 10 epochs) Run B (Phase 2: up to 20 epochs) Best validation accuracy 87.05% 88.84% Best validation loss 0.4009 0.3193 Test accuracy 84.15% (207/246) 88.21% (217/246) Test macro F1-score 0.83 0.88"
+    ],
+    "expected_keywords": [
+      [
+        "same weight",
+        "equal weight",
+        "equally",
+        "as much as",
+        "imbalance*",
+        "unbalanced"
+      ],
+      [
+        "0.83"
+      ],
+      [
+        "0.88"
+      ]
+    ]
+  },
+  {
+    "category": "unanswerable",
+    "question": "What sensitivity did human radiologists achieve on the same test images?",
+    "expect_no_answer": true,
+    "note": "No radiologist comparison was run."
+  },
+  {
+    "category": "unanswerable",
+    "question": "What is the name and download link of the public MRI dataset used?",
+    "expect_no_answer": true,
+    "note": "Only described as a public four-class dataset."
+  },
+  {
+    "category": "unanswerable",
+    "question": "What accuracy did EfficientNet reach on this dataset?",
+    "expect_no_answer": true,
+    "note": "EfficientNet appears only as future work."
+  },
+  {
+    "category": "unanswerable",
+    "question": "What is the area under the ROC curve of the fine-tuned MobileNetV2?",
+    "expect_no_answer": true,
+    "note": "ROC and AUC are not reported."
+  },
+  {
+    "category": "unanswerable",
+    "question": "How long does it take to generate one Grad-CAM heatmap?",
+    "expect_no_answer": true,
+    "note": "Only model inference time is given."
+  },
+  {
+    "category": "unanswerable",
+    "question": "How much RAM and which processor model did the training laptop have?",
+    "expect_no_answer": true,
+    "note": "Only 'laptop CPU, no GPU'."
+  },
+  {
+    "category": "unanswerable",
+    "question": "Which version of TensorFlow was used?",
+    "expect_no_answer": true,
+    "note": "TensorFlow is named without a version."
+  },
+  {
+    "category": "unanswerable",
+    "question": "What consultation fee does Sarvodaya Hospital charge?",
+    "expect_no_answer": true,
+    "note": "Fees must be confirmed with the hospital."
+  }
+]

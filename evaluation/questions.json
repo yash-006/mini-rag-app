@@ -1,28 +1,57 @@
 [
   {
     "question": "Explain Booth's multiplication algorithm.",
-    "evidence_phrases": ["Andrew Donald Booth"],
-    "expected_keywords": ["signed", "subtract"]
+    "evidence": [
+      "The key idea is that a long run of 1s in the multiplier can be replaced by one subtraction at the start of the run and one addition just after the end of the run.",
+      "In each cycle the algorithm looks at the pair formed by the last bit of Q and Q-1."
+    ],
+    "expected_keywords": [
+      "signed",
+      "subtract*"
+    ]
   },
   {
     "question": "What are the main registers used in Booth's algorithm?",
-    "evidence_phrases": ["Q-1"],
-    "expected_keywords": ["accumulator", "multiplier", "multiplicand"]
+    "evidence": [
+      "Booth's algorithm uses these registers: the accumulator A, which starts at 0 and builds the result; the multiplier register Q; the multiplicand register M;"
+    ],
+    "expected_keywords": [
+      "accumulator",
+      "multiplier",
+      "multiplicand"
+    ]
   },
   {
     "question": "What is arithmetic right shift?",
-    "evidence_phrases": ["sign bit is preserved"],
-    "expected_keywords": ["sign bit", "right"]
+    "evidence": [
+      "An arithmetic right shift moves every bit of a number one place to the right while the sign bit is preserved."
+    ],
+    "expected_keywords": [
+      "sign bit",
+      "right"
+    ]
   },
   {
     "question": "Explain restoring division.",
-    "evidence_phrases": ["adding M back"],
-    "expected_keywords": ["restor", "quotient", "remainder"]
+    "evidence": [
+      "In each of n cycles, the pair A and Q is shifted left by one bit, and then M is subtracted from A.",
+      "the last bit of Q is set to 0 and the old value of A is restored by adding M back."
+    ],
+    "expected_keywords": [
+      "restor*",
+      "quotient",
+      "remainder"
+    ]
   },
   {
     "question": "How does indexed addressing mode work?",
-    "evidence_phrases": ["index register"],
-    "expected_keywords": ["index register", "effective address"]
+    "evidence": [
+      "In indexed addressing, the effective address of the operand is the sum of the contents of an index register and a constant value given in the instruction."
+    ],
+    "expected_keywords": [
+      "index register",
+      "effective address"
+    ]
   },
   {
     "question": "How does the LRU page replacement policy work?",
