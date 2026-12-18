@@ -1,0 +1,28 @@
+{
+  "note": "Extra cost of rewriting only. Measured once, from a local machine, excluding rate-limit waits and the extra vector searches. Prices are the placeholders in src/metrics.py.",
+  "rewrite_latency_s": {
+    "n": 40,
+    "p50": 1.3465,
+    "p95": 5.7859,
+    "mean": 2.37975
+  },
+  "rewrite_embedding_latency_s": {
+    "n": 73,
+    "p50": 0.511,
+    "p95": 1.1126000000000003,
+    "mean": 0.5757123287671233
+  },
+  "added_latency_per_question_s_sequential": {
+    "n": 40,
+    "p50": 2.4955000000000003,
+    "p95": 7.0387499999999985,
+    "mean": 3.4304250000000005
+  },
+  "llm_calls": 40,
+  "extra_embedding_calls": 73,
+  "input_tokens": 2814,
+  "output_tokens": 890,
+  "estimated_llm_cost_usd": 0.000637,
+  "estimated_llm_cost_per_question_usd": 1.594e-05,
+  "embedding_price": "not included: no price in src/metrics.py"
+}

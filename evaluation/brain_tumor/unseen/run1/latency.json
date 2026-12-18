@@ -1,0 +1,281 @@
+{
+  "generate": true,
+  "summary": {
+    "embedding_s": {
+      "n": 20,
+      "p50": 0.63,
+      "p95": 1.193,
+      "mean": 0.731
+    },
+    "search_s": {
+      "n": 20,
+      "p50": 1.206,
+      "p95": 1.481,
+      "mean": 1.234
+    },
+    "rerank_s": {
+      "n": 20,
+      "p50": 0.519,
+      "p95": 0.648,
+      "mean": 0.527
+    },
+    "retrieval_total_s": {
+      "n": 20,
+      "p50": 2.483,
+      "p95": 3.089,
+      "mean": 2.491
+    },
+    "generation_s": {
+      "n": 19,
+      "p50": 0.882,
+      "p95": 1.786,
+      "mean": 1.111
+    },
+    "end_to_end_s": {
+      "n": 19,
+      "p50": 3.362,
+      "p95": 4.47,
+      "mean": 3.594
+    }
+  },
+  "per_question": [
+    {
+      "question": "Which four classes can the system assign to a brain MRI image?",
+      "status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "embedding_s": 0.516,
+      "search_s": 1.199,
+      "rerank_s": 0.561,
+      "retrieval_total_s": 2.275,
+      "generation_s": 0.99,
+      "end_to_end_s": 3.265
+    },
+    {
+      "question": "How many images were used for training, validation and testing?",
+      "status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "embedding_s": 1.192,
+      "search_s": 1.16,
+      "rerank_s": 0.532,
+      "retrieval_total_s": 2.884,
+      "generation_s": 1.268,
+      "end_to_end_s": 4.152
+    },
+    {
+      "question": "How well did the fine-tuned MobileNetV2 do on images it had never seen during training or model selection?",
+      "status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "embedding_s": 0.45,
+      "search_s": 1.083,
+      "rerank_s": 0.446,
+      "retrieval_total_s": 1.979,
+      "generation_s": 1.213,
+      "end_to_end_s": 3.192
+    },
+    {
+      "question": "If the raw data has no validation folder, how is it split, and how is the split kept repeatable?",
+      "status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "embedding_s": 0.808,
+      "search_s": 1.479,
+      "rerank_s": 0.994,
+      "retrieval_total_s": 3.281,
+      "generation_s": 1.006,
+      "end_to_end_s": 4.287
+    },
+    {
+      "question": "What kinds of random changes are applied to the training images as augmentation?",
+      "status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "embedding_s": 1.117,
+      "search_s": 1.116,
+      "rerank_s": 0.457,
+      "retrieval_total_s": 2.69,
+      "generation_s": 0.759,
+      "end_to_end_s": 3.449
+    },
+    {
+      "question": "What design trick lets MobileNetV2 get by with far less computation than an ordinary convolution?",
+      "status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "embedding_s": 0.901,
+      "search_s": 1.189,
+      "rerank_s": 0.558,
+      "retrieval_total_s": 2.648,
+      "generation_s": 1.423,
+      "end_to_end_s": 4.071
+    },
+    {
+      "question": "What is the reason for leaving the Batch Normalization layers untouched while fine-tuning?",
+      "status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "embedding_s": 0.86,
+      "search_s": 1.215,
+      "rerank_s": 0.525,
+      "retrieval_total_s": 2.6,
+      "generation_s": 1.486,
+      "end_to_end_s": 4.086
+    },
+    {
+      "question": "MRI scans are often greyscale, so how can they be fed into a network that was pretrained on colour pictures?",
+      "status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "embedding_s": 0.582,
+      "search_s": 1.327,
+      "rerank_s": 0.63,
+      "retrieval_total_s": 2.539,
+      "generation_s": 0.677,
+      "end_to_end_s": 3.215
+    },
+    {
+      "question": "Is there any sign that the fine-tuned MobileNetV2 was overfitting at its best epoch?",
+      "status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "embedding_s": 0.629,
+      "search_s": 1.521,
+      "rerank_s": 0.517,
+      "retrieval_total_s": 2.667,
+      "generation_s": 0.818,
+      "end_to_end_s": 3.486
+    },
+    {
+      "question": "If a scan is classified as having no tumor, should the user take that as an all-clear?",
+      "status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "embedding_s": 1.215,
+      "search_s": 1.342,
+      "rerank_s": 0.522,
+      "retrieval_total_s": 3.079,
+      "generation_s": 1.118,
+      "end_to_end_s": 4.197
+    },
+    {
+      "question": "What mistake did testing the offline assistant uncover, and how was it fixed?",
+      "status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "embedding_s": 0.585,
+      "search_s": 1.204,
+      "rerank_s": 0.433,
+      "retrieval_total_s": 2.222,
+      "generation_s": 0.642,
+      "end_to_end_s": 2.864
+    },
+    {
+      "question": "Which of the two models is quicker at making predictions on a CPU, and by roughly how much?",
+      "status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "embedding_s": 0.475,
+      "search_s": 1.192,
+      "rerank_s": 0.488,
+      "retrieval_total_s": 2.155,
+      "generation_s": 0.719,
+      "end_to_end_s": 2.874
+    },
+    {
+      "question": "Which tumor class gave MobileNetV2 the most trouble, and what do the authors suggest doing about it?",
+      "status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "embedding_s": 0.495,
+      "search_s": 1.158,
+      "rerank_s": 0.531,
+      "retrieval_total_s": 2.184,
+      "generation_s": 3.934,
+      "end_to_end_s": 6.118
+    },
+    {
+      "question": "Did extending the fine-tuning schedule pay off? Describe how the two runs differed and what happened to test accuracy.",
+      "status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "embedding_s": 0.55,
+      "search_s": 1.213,
+      "rerank_s": 0.523,
+      "retrieval_total_s": 2.285,
+      "generation_s": 0.799,
+      "end_to_end_s": 3.085
+    },
+    {
+      "question": "When the online AI mode is on, which language models can answer, and what information is kept from them?",
+      "status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "embedding_s": 0.867,
+      "search_s": 1.208,
+      "rerank_s": 0.504,
+      "retrieval_total_s": 2.579,
+      "generation_s": 0.783,
+      "end_to_end_s": 3.362
+    },
+    {
+      "question": "How do the custom CNN and the MobileNetV2 base compare in size, and how long did each model take to train?",
+      "status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "embedding_s": 0.63,
+      "search_s": 1.254,
+      "rerank_s": 0.544,
+      "retrieval_total_s": 2.428,
+      "generation_s": 0.882,
+      "end_to_end_s": 3.31
+    },
+    {
+      "question": "How many different patients are represented in the brain MRI dataset?",
+      "status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "embedding_s": 0.633,
+      "search_s": 1.173,
+      "rerank_s": 0.467,
+      "retrieval_total_s": 2.272,
+      "generation_s": 0.549,
+      "end_to_end_s": 2.821
+    },
+    {
+      "question": "How much disk space does each of the saved model files take up?",
+      "status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "embedding_s": 0.578,
+      "search_s": 1.258,
+      "rerank_s": 0.448,
+      "retrieval_total_s": 2.284,
+      "generation_s": 0.495,
+      "end_to_end_s": 2.78
+    },
+    {
+      "question": "How many people took part in user testing of the web application?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.924,
+      "search_s": 1.292,
+      "rerank_s": 0.436,
+      "retrieval_total_s": 2.653
+    },
+    {
+      "question": "How many seconds does the online AI assistant typically take to reply to a question?",
+      "status": "ok",
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "embedding_s": 0.609,
+      "search_s": 1.1,
+      "rerank_s": 0.414,
+      "retrieval_total_s": 2.122,
+      "generation_s": 1.547,
+      "end_to_end_s": 3.669
+    }
+  ]
+}

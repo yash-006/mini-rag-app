@@ -20,3 +20,10 @@ an evidence passage). If any of them must change, run the baseline again.
   a correct answer worded in an unlisted way. Read failed answers by hand.
 - Labels may not list every place that answers a question.
 - One document and 40 questions: one answerable question is about 3 points.
+
+## Now used for tuning
+
+From the candidate depth experiment onwards, these 40 questions are used to
+CHOOSE settings, so their scores are no longer an unbiased estimate. Before
+claiming that a selected configuration is better, validate it once on new
+questions that played no part in choosing it.

@@ -1,0 +1,1346 @@
+{
+  "summary": {
+    "questions": 40,
+    "errors": 0,
+    "success_rate": 1.0,
+    "scored_answerable": 32,
+    "total_answerable": 32,
+    "vector": {
+      "hit@1": 0.59375,
+      "recall@1": 0.4895833333333333,
+      "hit@3": 0.8125,
+      "recall@3": 0.75,
+      "hit@5": 0.90625,
+      "recall@5": 0.890625,
+      "mrr": 0.7145833333333333
+    },
+    "reranked": {
+      "hit@1": 0.84375,
+      "recall@1": 0.7552083333333334,
+      "hit@3": 0.90625,
+      "recall@3": 0.890625,
+      "hit@5": 0.90625,
+      "recall@5": 0.890625,
+      "mrr": 0.8697916666666666
+    },
+    "production": {
+      "hit@1": 0.84375,
+      "recall@1": 0.7552083333333334,
+      "hit@3": 0.90625,
+      "recall@3": 0.890625,
+      "mrr": 0.8697916666666666
+    },
+    "false_refusals": [
+      1,
+      32
+    ],
+    "correct_refusals": [
+      2,
+      8
+    ],
+    "false_refusal_rate": 0.03125,
+    "correct_refusal_rate": 0.25,
+    "by_category": {
+      "direct": {
+        "questions": 12,
+        "errors": 0,
+        "success_rate": 1.0,
+        "scored_answerable": 12,
+        "total_answerable": 12,
+        "vector": {
+          "hit@1": 0.6666666666666666,
+          "recall@1": 0.6666666666666666,
+          "hit@3": 0.9166666666666666,
+          "recall@3": 0.9166666666666666,
+          "hit@5": 1.0,
+          "recall@5": 1.0,
+          "mrr": 0.7986111111111112
+        },
+        "reranked": {
+          "hit@1": 0.9166666666666666,
+          "recall@1": 0.9166666666666666,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@5": 1.0,
+          "recall@5": 1.0,
+          "mrr": 0.9444444444444445
+        },
+        "production": {
+          "hit@1": 0.9166666666666666,
+          "recall@1": 0.9166666666666666,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "mrr": 0.9444444444444445
+        },
+        "false_refusals": [
+          0,
+          12
+        ],
+        "correct_refusals": [
+          0,
+          0
+        ],
+        "false_refusal_rate": 0.0,
+        "correct_refusal_rate": null
+      },
+      "paraphrased": {
+        "questions": 12,
+        "errors": 0,
+        "success_rate": 1.0,
+        "scored_answerable": 12,
+        "total_answerable": 12,
+        "vector": {
+          "hit@1": 0.3333333333333333,
+          "recall@1": 0.3333333333333333,
+          "hit@3": 0.6666666666666666,
+          "recall@3": 0.6666666666666666,
+          "hit@5": 0.8333333333333334,
+          "recall@5": 0.8333333333333334,
+          "mrr": 0.5236111111111111
+        },
+        "reranked": {
+          "hit@1": 0.8333333333333334,
+          "recall@1": 0.8333333333333334,
+          "hit@3": 0.8333333333333334,
+          "recall@3": 0.8333333333333334,
+          "hit@5": 0.8333333333333334,
+          "recall@5": 0.8333333333333334,
+          "mrr": 0.8333333333333334
+        },
+        "production": {
+          "hit@1": 0.8333333333333334,
+          "recall@1": 0.8333333333333334,
+          "hit@3": 0.8333333333333334,
+          "recall@3": 0.8333333333333334,
+          "mrr": 0.8333333333333334
+        },
+        "false_refusals": [
+          1,
+          12
+        ],
+        "correct_refusals": [
+          0,
+          0
+        ],
+        "false_refusal_rate": 0.08333333333333333,
+        "correct_refusal_rate": null
+      },
+      "multi_passage": {
+        "questions": 8,
+        "errors": 0,
+        "success_rate": 1.0,
+        "scored_answerable": 8,
+        "total_answerable": 8,
+        "vector": {
+          "hit@1": 0.875,
+          "recall@1": 0.4583333333333333,
+          "hit@3": 0.875,
+          "recall@3": 0.625,
+          "hit@5": 0.875,
+          "recall@5": 0.8125,
+          "mrr": 0.875
+        },
+        "reranked": {
+          "hit@1": 0.75,
+          "recall@1": 0.3958333333333333,
+          "hit@3": 0.875,
+          "recall@3": 0.8125,
+          "hit@5": 0.875,
+          "recall@5": 0.8125,
+          "mrr": 0.8125
+        },
+        "production": {
+          "hit@1": 0.75,
+          "recall@1": 0.3958333333333333,
+          "hit@3": 0.875,
+          "recall@3": 0.8125,
+          "mrr": 0.8125
+        },
+        "false_refusals": [
+          0,
+          8
+        ],
+        "correct_refusals": [
+          0,
+          0
+        ],
+        "false_refusal_rate": 0.0,
+        "correct_refusal_rate": null
+      },
+      "unanswerable": {
+        "questions": 8,
+        "errors": 0,
+        "success_rate": 1.0,
+        "scored_answerable": 0,
+        "total_answerable": 0,
+        "vector": {},
+        "reranked": {},
+        "production": {},
+        "false_refusals": [
+          0,
+          0
+        ],
+        "correct_refusals": [
+          2,
+          8
+        ],
+        "false_refusal_rate": null,
+        "correct_refusal_rate": 0.25
+      }
+    }
+  },
+  "results": [
+    {
+      "question": "What batch size is used in the input pipeline?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "Which random seed is used to split the images into training and validation folders?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "What dropout rate is used in the MobileNetV2 classification head?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "How many layers of the MobileNetV2 base network are unfrozen for fine-tuning?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "What is the recall of the meningioma class for MobileNetV2 on the test set?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.25
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "Below what highest probability does the application show a warning?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "Which helpline is given for messages that suggest self-harm?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 2,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "How many previous messages does the AI model receive?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 1,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "How many hospitals are listed in the Find Care tab?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.3333333333333333
+      },
+      "reranked": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.3333333333333333
+      },
+      "production": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 0.3333333333333333
+      }
+    },
+    {
+      "question": "What was the lowest validation loss reached during MobileNetV2 training?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "Which layer does Grad-CAM use for the fine-tuned MobileNetV2 model?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "How long did MobileNetV2 training take in total on the CPU?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "Why is it fine to image someone's head again and again while watching a growth?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 1,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "Why would training on ordinary snapshots help with diagnosing from medical pictures?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "Is the coloured overlay enough to trust that the answer is right?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.25
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "What goes wrong if every weight gets updated together right from the start?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 1,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.2
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "Which diagnosis does the stronger network hand out too freely?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 0,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0
+      },
+      "reranked": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0
+      },
+      "production": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "question": "Did the chosen system memorise its practice examples somewhat?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 1,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0
+      },
+      "reranked": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0
+      },
+      "production": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "question": "How did the authors discover their homemade model was just repeating one fixed reply?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 1,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "Does a patient's picture leave the computer when they talk to the helper?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 2,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.3333333333333333
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "Why could the published scores look rosier than reality, given how the pictures were divided?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 2,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "What happens to the chat helper when there is no web connection?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "What did a medical centre have to show to make it into the directory?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 1,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "Why can't a visitor find a number to ring a particular surgeon?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "What emergency reply does a seizure message get, and was that safety behaviour confirmed in testing?",
+      "category": "multi_passage",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 2,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "At what confidence does the app warn the user, and why is that warning not a full answer to non-MRI uploads?",
+      "category": "multi_passage",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "How strong is the random rotation and zoom, and what caching mistake once stopped augmentation from varying?",
+      "category": "multi_passage",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 0.6666666666666666,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 0.6666666666666666,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 0.6666666666666666,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "How do you switch on the AI assistant when running the project, and what happens if the online call fails?",
+      "category": "multi_passage",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 0.5,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 0.5,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 0.5,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "What input range was MobileNetV2 originally trained on, and what scaling inconsistency was found during development?",
+      "category": "multi_passage",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 0.5,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "Which specialists does the app suggest for a pituitary tumor, and how many test images of other classes were wrongly labelled as that tumor?",
+      "category": "multi_passage",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 0.5,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      }
+    },
+    {
+      "question": "Why were the heatmaps not scored numerically, and which network is proposed to make that possible?",
+      "category": "multi_passage",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0
+      },
+      "reranked": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0
+      },
+      "production": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "mrr": 0.0
+      }
+    },
+    {
+      "question": "Why does the report use macro-averaged scores, and how did test macro F1 change between Run A and Run B?",
+      "category": "multi_passage",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 0.5,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5
+      },
+      "production": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 0.5
+      }
+    },
+    {
+      "question": "What sensitivity did human radiologists achieve on the same test images?",
+      "category": "unanswerable",
+      "expect_no_answer": true,
+      "status": "ok",
+      "cost_usd": 0.002,
+      "chunks_kept": 0
+    },
+    {
+      "question": "What is the name and download link of the public MRI dataset used?",
+      "category": "unanswerable",
+      "expect_no_answer": true,
+      "status": "ok",
+      "cost_usd": 0.002,
+      "chunks_kept": 3
+    },
+    {
+      "question": "What accuracy did EfficientNet reach on this dataset?",
+      "category": "unanswerable",
+      "expect_no_answer": true,
+      "status": "ok",
+      "cost_usd": 0.002,
+      "chunks_kept": 0
+    },
+    {
+      "question": "What is the area under the ROC curve of the fine-tuned MobileNetV2?",
+      "category": "unanswerable",
+      "expect_no_answer": true,
+      "status": "ok",
+      "cost_usd": 0.002,
+      "chunks_kept": 3
+    },
+    {
+      "question": "How long does it take to generate one Grad-CAM heatmap?",
+      "category": "unanswerable",
+      "expect_no_answer": true,
+      "status": "ok",
+      "cost_usd": 0.002,
+      "chunks_kept": 3
+    },
+    {
+      "question": "How much RAM and which processor model did the training laptop have?",
+      "category": "unanswerable",
+      "expect_no_answer": true,
+      "status": "ok",
+      "cost_usd": 0.002,
+      "chunks_kept": 1
+    },
+    {
+      "question": "Which version of TensorFlow was used?",
+      "category": "unanswerable",
+      "expect_no_answer": true,
+      "status": "ok",
+      "cost_usd": 0.002,
+      "chunks_kept": 2
+    },
+    {
+      "question": "What consultation fee does Sarvodaya Hospital charge?",
+      "category": "unanswerable",
+      "expect_no_answer": true,
+      "status": "ok",
+      "cost_usd": 0.002,
+      "chunks_kept": 1
+    }
+  ]
+}

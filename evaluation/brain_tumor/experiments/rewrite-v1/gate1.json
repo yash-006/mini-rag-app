@@ -1,0 +1,950 @@
+{
+  "passed": false,
+  "candidate_recall@5_original": 0.890625,
+  "candidate_recall@5_fused": 0.859375,
+  "gain": -0.0312,
+  "gains": {},
+  "losses": {
+    "29": -0.5,
+    "30": -0.5
+  },
+  "questions": [
+    {
+      "question_number": 1,
+      "question": "What batch size is used in the input pipeline?",
+      "rewrites": [
+        "input pipeline batch size configuration",
+        "batch size parameter technical specifications"
+      ],
+      "original_top": [
+        40,
+        48,
+        101,
+        37,
+        44
+      ],
+      "fused_top": [
+        40,
+        48,
+        99,
+        42,
+        101
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 2,
+      "question": "Which random seed is used to split the images into training and validation folders?",
+      "rewrites": [
+        "image dataset random seed training validation split",
+        "random number generator seed train validation partition"
+      ],
+      "original_top": [
+        37,
+        36,
+        39,
+        40,
+        35
+      ],
+      "fused_top": [
+        37,
+        36,
+        39,
+        40,
+        79
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 3,
+      "question": "What dropout rate is used in the MobileNetV2 classification head?",
+      "rewrites": [
+        "MobileNetV2 classification head dropout rate"
+      ],
+      "original_top": [
+        45,
+        44,
+        43,
+        48,
+        65
+      ],
+      "fused_top": [
+        45,
+        44,
+        43,
+        48,
+        65
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 4,
+      "question": "How many layers of the MobileNetV2 base network are unfrozen for fine-tuning?",
+      "rewrites": [
+        "MobileNetV2 base network unfrozen layers fine-tuning"
+      ],
+      "original_top": [
+        45,
+        65,
+        102,
+        48,
+        47
+      ],
+      "fused_top": [
+        45,
+        102,
+        65,
+        48,
+        66
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 5,
+      "question": "What is the recall of the meningioma class for MobileNetV2 on the test set?",
+      "rewrites": [
+        "MobileNetV2 meningioma class recall test set"
+      ],
+      "original_top": [
+        76,
+        74,
+        73,
+        69,
+        72
+      ],
+      "fused_top": [
+        76,
+        74,
+        73,
+        69,
+        72
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 6,
+      "question": "Below what highest probability does the application show a warning?",
+      "rewrites": [
+        "probability threshold warning message display criteria",
+        "maximum probability for application warning generation"
+      ],
+      "original_top": [
+        54,
+        55,
+        82,
+        86,
+        84
+      ],
+      "fused_top": [
+        54,
+        55,
+        82,
+        57,
+        84
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 7,
+      "question": "Which helpline is given for messages that suggest self-harm?",
+      "rewrites": [
+        "self harm message helpline contact information",
+        "helpline resources for self harm content"
+      ],
+      "original_top": [
+        83,
+        56,
+        57,
+        84,
+        58
+      ],
+      "fused_top": [
+        83,
+        56,
+        57,
+        58,
+        84
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 8,
+      "question": "How many previous messages does the AI model receive?",
+      "rewrites": [
+        "context window message history limit",
+        "previous messages input count AI model"
+      ],
+      "original_top": [
+        57,
+        58,
+        56,
+        84,
+        83
+      ],
+      "fused_top": [
+        57,
+        58,
+        56,
+        84,
+        83
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 9,
+      "question": "How many hospitals are listed in the Find Care tab?",
+      "rewrites": [
+        "Find Care tab hospital count",
+        "number of hospitals listed Find Care"
+      ],
+      "original_top": [
+        60,
+        107,
+        59,
+        61,
+        106
+      ],
+      "fused_top": [
+        60,
+        107,
+        59,
+        61,
+        106
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 10,
+      "question": "What was the lowest validation loss reached during MobileNetV2 training?",
+      "rewrites": [
+        "MobileNetV2 training validation loss minimum",
+        "lowest validation loss MobileNetV2"
+      ],
+      "original_top": [
+        65,
+        66,
+        68,
+        48,
+        69
+      ],
+      "fused_top": [
+        65,
+        66,
+        68,
+        48,
+        69
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 11,
+      "question": "Which layer does Grad-CAM use for the fine-tuned MobileNetV2 model?",
+      "rewrites": [
+        "Grad-CAM target layer fine-tuned MobileNetV2 architecture"
+      ],
+      "original_top": [
+        51,
+        103,
+        105,
+        97,
+        45
+      ],
+      "fused_top": [
+        51,
+        103,
+        105,
+        97,
+        45
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 12,
+      "question": "How long did MobileNetV2 training take in total on the CPU?",
+      "rewrites": [
+        "MobileNetV2 training duration CPU",
+        "MobileNetV2 total CPU training time"
+      ],
+      "original_top": [
+        48,
+        65,
+        74,
+        44,
+        45
+      ],
+      "fused_top": [
+        48,
+        65,
+        74,
+        44,
+        45
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 13,
+      "question": "Why is it fine to image someone's head again and again while watching a growth?",
+      "rewrites": [
+        "magnetic resonance imaging biological safety repetition threshold",
+        "repeated head imaging safety longitudinal growth monitoring"
+      ],
+      "original_top": [
+        20,
+        18,
+        25,
+        87,
+        86
+      ],
+      "fused_top": [
+        20,
+        54,
+        86,
+        85,
+        87
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 14,
+      "question": "Why would training on ordinary snapshots help with diagnosing from medical pictures?",
+      "rewrites": [
+        "impact of ordinary image pretraining on medical image diagnosis",
+        "benefits of natural image snapshots for medical computer vision models"
+      ],
+      "original_top": [
+        21,
+        22,
+        23,
+        96,
+        24
+      ],
+      "fused_top": [
+        21,
+        23,
+        96,
+        22,
+        97
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 15,
+      "question": "Is the coloured overlay enough to trust that the answer is right?",
+      "rewrites": [
+        "colored overlay reliability verification",
+        "answer validation mechanism colored overlay"
+      ],
+      "original_top": [
+        81,
+        51,
+        82,
+        25,
+        84
+      ],
+      "fused_top": [
+        81,
+        51,
+        82,
+        53,
+        25
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 16,
+      "question": "What goes wrong if every weight gets updated together right from the start?",
+      "rewrites": [
+        "simultaneous weight update failure",
+        "early training phase parameter synchronization issues"
+      ],
+      "original_top": [
+        79,
+        78,
+        43,
+        80,
+        45
+      ],
+      "fused_top": [
+        78,
+        79,
+        80,
+        45,
+        65
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 17,
+      "question": "Which diagnosis does the stronger network hand out too freely?",
+      "rewrites": [
+        "diagnostic classification error rate strong network",
+        "false positive diagnosis neural network architecture"
+      ],
+      "original_top": [
+        86,
+        87,
+        85,
+        79,
+        21
+      ],
+      "fused_top": [
+        85,
+        87,
+        21,
+        79,
+        90
+      ],
+      "recall_before": 0.0,
+      "recall_after": 0.0
+    },
+    {
+      "question_number": 18,
+      "question": "Did the chosen system memorise its practice examples somewhat?",
+      "rewrites": [
+        "system memorization practice examples evaluation",
+        "training data memorization extent assessment"
+      ],
+      "original_top": [
+        82,
+        79,
+        83,
+        62,
+        81
+      ],
+      "fused_top": [
+        79,
+        82,
+        81,
+        78,
+        62
+      ],
+      "recall_before": 0.0,
+      "recall_after": 0.0
+    },
+    {
+      "question_number": 19,
+      "question": "How did the authors discover their homemade model was just repeating one fixed reply?",
+      "rewrites": [
+        "homemade model fixed reply detection methodology",
+        "empirical evaluation of generated output repetition in custom model"
+      ],
+      "original_top": [
+        79,
+        83,
+        84,
+        57,
+        56
+      ],
+      "fused_top": [
+        79,
+        65,
+        57,
+        83,
+        82
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 20,
+      "question": "Does a patient's picture leave the computer when they talk to the helper?",
+      "rewrites": [
+        "patient image data transmission network communication",
+        "remote assistance media stream privacy security"
+      ],
+      "original_top": [
+        82,
+        58,
+        57,
+        83,
+        53
+      ],
+      "fused_top": [
+        58,
+        82,
+        57,
+        54,
+        53
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 21,
+      "question": "Why could the published scores look rosier than reality, given how the pictures were divided?",
+      "rewrites": [
+        "dataset split methodology evaluation bias",
+        "published performance metrics discrepancy validation"
+      ],
+      "original_top": [
+        85,
+        50,
+        36,
+        90,
+        71
+      ],
+      "fused_top": [
+        85,
+        79,
+        78,
+        77,
+        50
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 22,
+      "question": "What happens to the chat helper when there is no web connection?",
+      "rewrites": [
+        "chat helper offline behavior",
+        "network disconnection chat helper response"
+      ],
+      "original_top": [
+        58,
+        57,
+        56,
+        83,
+        82
+      ],
+      "fused_top": [
+        58,
+        57,
+        83,
+        56,
+        82
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 23,
+      "question": "What did a medical centre have to show to make it into the directory?",
+      "rewrites": [
+        "medical centre directory inclusion criteria",
+        "requirements for medical facility listing"
+      ],
+      "original_top": [
+        61,
+        60,
+        107,
+        83,
+        59
+      ],
+      "fused_top": [
+        61,
+        60,
+        107,
+        59,
+        87
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 24,
+      "question": "Why can't a visitor find a number to ring a particular surgeon?",
+      "rewrites": [
+        "surgeon telephone directory contact information accessibility",
+        "hospital visitor policy surgeon direct dialing"
+      ],
+      "original_top": [
+        60,
+        61,
+        107,
+        58,
+        87
+      ],
+      "fused_top": [
+        60,
+        61,
+        107,
+        58,
+        59
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 25,
+      "question": "What emergency reply does a seizure message get, and was that safety behaviour confirmed in testing?",
+      "rewrites": [
+        "seizure message emergency reply",
+        "seizure message safety behavior testing confirmation"
+      ],
+      "original_top": [
+        83,
+        56,
+        57,
+        84,
+        58
+      ],
+      "fused_top": [
+        83,
+        57,
+        56,
+        84,
+        58
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 26,
+      "question": "At what confidence does the app warn the user, and why is that warning not a full answer to non-MRI uploads?",
+      "rewrites": [
+        "confidence threshold for application user warning",
+        "limitations of warning message for non-MRI image uploads"
+      ],
+      "original_top": [
+        54,
+        85,
+        86,
+        57,
+        55
+      ],
+      "fused_top": [
+        54,
+        86,
+        85,
+        55,
+        57
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 27,
+      "question": "How strong is the random rotation and zoom, and what caching mistake once stopped augmentation from varying?",
+      "rewrites": [
+        "random rotation and zoom magnitude",
+        "data augmentation caching bug variation"
+      ],
+      "original_top": [
+        39,
+        78,
+        77,
+        40,
+        38
+      ],
+      "fused_top": [
+        39,
+        78,
+        38,
+        40,
+        77
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 28,
+      "question": "How do you switch on the AI assistant when running the project, and what happens if the online call fails?",
+      "rewrites": [
+        "AI assistant activation procedure",
+        "online call failure behavior"
+      ],
+      "original_top": [
+        58,
+        83,
+        82,
+        56,
+        53
+      ],
+      "fused_top": [
+        83,
+        58,
+        56,
+        82,
+        57
+      ],
+      "recall_before": 0.5,
+      "recall_after": 0.5
+    },
+    {
+      "question_number": 29,
+      "question": "What input range was MobileNetV2 originally trained on, and what scaling inconsistency was found during development?",
+      "rewrites": [
+        "MobileNetV2 original training input range",
+        "MobileNetV2 development scaling inconsistency"
+      ],
+      "original_top": [
+        38,
+        97,
+        44,
+        78,
+        65
+      ],
+      "fused_top": [
+        97,
+        44,
+        38,
+        48,
+        65
+      ],
+      "recall_before": 1.0,
+      "recall_after": 0.5
+    },
+    {
+      "question_number": 30,
+      "question": "Which specialists does the app suggest for a pituitary tumor, and how many test images of other classes were wrongly labelled as that tumor?",
+      "rewrites": [
+        "application specialist recommendations pituitary tumor",
+        "false positive classification metrics pituitary tumor test images"
+      ],
+      "original_top": [
+        71,
+        90,
+        82,
+        59,
+        72
+      ],
+      "fused_top": [
+        90,
+        71,
+        73,
+        87,
+        72
+      ],
+      "recall_before": 1.0,
+      "recall_after": 0.5
+    },
+    {
+      "question_number": 31,
+      "question": "Why were the heatmaps not scored numerically, and which network is proposed to make that possible?",
+      "rewrites": [
+        "reasons for non-numerical heatmap scoring",
+        "proposed neural network architecture for numerical heatmap scoring"
+      ],
+      "original_top": [
+        105,
+        25,
+        51,
+        30,
+        50
+      ],
+      "fused_top": [
+        105,
+        51,
+        25,
+        30,
+        50
+      ],
+      "recall_before": 0.0,
+      "recall_after": 0.0
+    },
+    {
+      "question_number": 32,
+      "question": "Why does the report use macro-averaged scores, and how did test macro F1 change between Run A and Run B?",
+      "rewrites": [
+        "macro-averaged scores rationale",
+        "macro F1 score comparison Run A and Run B"
+      ],
+      "original_top": [
+        50,
+        76,
+        70,
+        75,
+        7
+      ],
+      "fused_top": [
+        50,
+        70,
+        76,
+        7,
+        75
+      ],
+      "recall_before": 1.0,
+      "recall_after": 1.0
+    },
+    {
+      "question_number": 33,
+      "question": "What sensitivity did human radiologists achieve on the same test images?",
+      "rewrites": [
+        "human radiologist sensitivity test image performance"
+      ],
+      "original_top": [
+        71,
+        85,
+        21,
+        73,
+        76
+      ],
+      "fused_top": [
+        21,
+        85,
+        71,
+        73,
+        76
+      ]
+    },
+    {
+      "question_number": 34,
+      "question": "What is the name and download link of the public MRI dataset used?",
+      "rewrites": [
+        "public MRI dataset name",
+        "MRI dataset download link"
+      ],
+      "original_top": [
+        35,
+        6,
+        34,
+        85,
+        28
+      ],
+      "fused_top": [
+        35,
+        6,
+        28,
+        16,
+        34
+      ]
+    },
+    {
+      "question_number": 35,
+      "question": "What accuracy did EfficientNet reach on this dataset?",
+      "rewrites": [
+        "EfficientNet accuracy on dataset",
+        "EfficientNet performance metrics evaluation dataset"
+      ],
+      "original_top": [
+        69,
+        66,
+        68,
+        75,
+        65
+      ],
+      "fused_top": [
+        69,
+        75,
+        66,
+        65,
+        47
+      ]
+    },
+    {
+      "question_number": 36,
+      "question": "What is the area under the ROC curve of the fine-tuned MobileNetV2?",
+      "rewrites": [
+        "Area under the ROC curve fine-tuned MobileNetV2"
+      ],
+      "original_top": [
+        65,
+        76,
+        74,
+        45,
+        48
+      ],
+      "fused_top": [
+        65,
+        76,
+        74,
+        45,
+        73
+      ]
+    },
+    {
+      "question_number": 37,
+      "question": "How long does it take to generate one Grad-CAM heatmap?",
+      "rewrites": [
+        "Grad-CAM heatmap generation latency",
+        "Grad-CAM computation time per image"
+      ],
+      "original_top": [
+        51,
+        105,
+        104,
+        81,
+        103
+      ],
+      "fused_top": [
+        51,
+        105,
+        81,
+        104,
+        103
+      ]
+    },
+    {
+      "question_number": 38,
+      "question": "How much RAM and which processor model did the training laptop have?",
+      "rewrites": [
+        "training laptop RAM capacity",
+        "training laptop processor model"
+      ],
+      "original_top": [
+        48,
+        82,
+        106,
+        44,
+        65
+      ],
+      "fused_top": [
+        48,
+        44,
+        106,
+        65,
+        82
+      ]
+    },
+    {
+      "question_number": 39,
+      "question": "Which version of TensorFlow was used?",
+      "rewrites": [
+        "TensorFlow version specification"
+      ],
+      "original_top": [
+        99,
+        101,
+        40,
+        79,
+        11
+      ],
+      "fused_top": [
+        99,
+        101,
+        40,
+        11,
+        103
+      ]
+    },
+    {
+      "question_number": 40,
+      "question": "What consultation fee does Sarvodaya Hospital charge?",
+      "rewrites": [
+        "Sarvodaya Hospital consultation fee schedule",
+        "Sarvodaya Hospital out-patient department consultation charges"
+      ],
+      "original_top": [
+        107,
+        108,
+        60,
+        59,
+        61
+      ],
+      "fused_top": [
+        107,
+        108,
+        60,
+        61,
+        59
+      ]
+    }
+  ]
+}

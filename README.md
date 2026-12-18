@@ -1,20 +1,9 @@
-# 📚 Mini RAG
+# Mini RAG
 
-A small Retrieval-Augmented Generation (RAG) app. Paste text or upload a PDF/TXT file, ask a question, and get an answer with numbered citations (`[1]`, `[2]`) that point to the exact source snippets shown below it.
+A small retrieval-augmented generation (RAG) app with a documented evaluation. Paste text or upload a PDF/TXT file, ask a question, and get an answer with numbered citations (`[1]`, `[2]`) that point to the source snippets shown below it. The repository also contains a reproducible evaluation harness and the results of three experiments that were rejected.
 
 - **Live app:** https://ragiify.streamlit.app
-- **GitHub:** https://github.com/yash-006/mini-rag-app
-- **Author:** Yash Srivastva
-
-## Features
-
-- Paste text or upload a PDF/TXT file (both are supported).
-- Documents are chunked, embedded and stored in a hosted vector database.
-- Search is limited to the document you select, and previously stored documents can be picked again after a page refresh.
-- Retrieval followed by reranking, then a grounded answer with inline citations.
-- Source snippets shown under every answer, with the cited ones marked.
-- Graceful "no answer" reply when the document does not contain the answer.
-- Request timing per stage, token counts and a rough cost estimate under every answer.
+- **Author:** Yash Srivastava
 
 ## Architecture
 
@@ -24,193 +13,121 @@ flowchart LR
     B --> C[Chunk: 1000 chars, 200 overlap]
     C --> D[Gemini embeddings, 3072 dims]
     D --> E[(Qdrant Cloud)]
-    Q[User question] --> F[Gemini query embedding]
-    F --> G[Qdrant top-k search, filtered by document]
+    Q[Question] --> F[Gemini query embedding]
+    F --> G[Qdrant top-5, filtered by document]
     E --> G
-    G --> H[Cohere rerank + min score filter]
+    G --> H[Cohere rerank, keep top-3 above 0.1]
     H --> I[Gemini answer with citations]
-    I --> J[Answer + citations + sources + timing and cost]
+    I --> J[Answer + sources + timing and cost]
 ```
 
-**Ingestion:** text extraction → chunking → batched embeddings → upsert into Qdrant.
-**Query:** embed the question → vector search (top-k, one document) → Cohere rerank → Gemini answers using only the kept chunks → UI shows the answer, sources, timings and cost.
-
-## Providers
-
-| Part | Provider / model |
+| Part | Choice |
 |---|---|
-| Vector database | Qdrant Cloud |
-| Embeddings | Google Gemini `gemini-embedding-001` (3072 dimensions) |
-| Reranker | Cohere `rerank-v5.0-fast` |
-| LLM | Google Gemini `gemini-3.5-flash-lite` |
-| Frontend | Streamlit |
-| Hosting | Streamlit Community Cloud |
+| Embeddings | Google `gemini-embedding-001`, 3072 dimensions (document and query task types) |
+| Vector store | Qdrant Cloud, cosine, payload indexes on `document_id` and `chunk_index` |
+| Reranker | Cohere `rerank-v5.0-fast`, minimum relevance 0.1 |
+| LLM | `gemini-3.5-flash-lite`, with `gemini-3.6-flash` as backup on temporary errors |
+| Prompt rules | Use only the numbered sources, cite as `[n]`, reply with a fixed sentence if the answer is missing |
+| UI | Streamlit |
 
-## Vector database schema
+If no chunk passes the 0.1 relevance cutoff, the app replies "no answer" without calling the LLM. Re-uploading a document with the same name replaces it (stable point IDs, embed before delete).
 
-- **Collection:** `mini_rag_documents`
-- **Vector size:** 3072
-- **Distance:** cosine
-- **Payload fields:**
+## Evaluation methodology
 
-| Field | Meaning |
-|---|---|
-| `text` | the chunk text |
-| `document_name` | file name or the title given to pasted text |
-| `document_id` | first 16 characters of the SHA-256 hash of the document name |
-| `chunk_index` | position of the chunk in the document (starts at 0) |
-| `total_chunks` | number of chunks in the document |
+The evaluation lives in `scripts/` and `evaluation/` and never touches the app's Qdrant collection (it uses `mini_rag_eval`).
 
-- **Payload indexes:** `document_id` (keyword) and `chunk_index` (integer), used for filtering and for listing documents.
-- **Upsert strategy:** each point ID is a deterministic UUID (UUIDv5) built from `document_id` + `chunk_index`. When a document is stored again, its old chunks are deleted first and the new ones upserted, so re-uploading never creates duplicates. Embeddings are requested in batches of 50 and points are upserted in batches of 64. Embedding runs *before* the delete, so a failed embedding call leaves the old version intact.
+- **Documents and questions.** A 37-page project report (109 chunks). A frozen **tuning set** of 40 questions (12 direct, 12 paraphrased, 8 multi-passage, 8 unanswerable) and an **unseen set** of 20 questions (16 answerable, 4 unanswerable) written after the pipeline settings were fixed.
+- **Relevance labels.** Each answerable question lists the passages needed to answer it; a fact that appears in several places lists each copy as an alternative. A retrieved chunk counts only if it contains **100% of a passage**, so a chunk cut off before the answer scores nothing.
+- **Retrieval metrics.** Hit@K, Recall@K (share of required passages found) and MRR, reported for vector order, reranked order and the production view (cutoff plus top-3), per question category.
+- **Refusals.** Retrieval level (no chunk above the cutoff) and answer level (the model's fixed refusal sentence).
+- **Generation metrics.** An answer passes if it has a citation, is not a refusal and contains every required keyword group (alternatives allowed, whole-word matching).
+- **Latency.** Per-stage timings (embedding, search, rerank, generation) from live calls only. Cached runs never produce latency numbers.
+- **Hygiene.** Labels were validated offline against the extracted text, datasets were committed before runs, and the tuning set was never edited after its baseline.
 
-## Chunking
+## Results
 
-- Character-based chunks of **1000 characters** with **200 characters of overlap** (20%).
-- Chunks try to end at a newline or space so words are not cut in half, and tiny trailing chunks are avoided.
-- For PDFs, page markers (`--- Page N ---`) stay inside the text.
+Production settings (top-5 retrieval, top-3 kept, cutoff 0.1) did not change at any point.
 
-## Retriever and reranker settings
+| | Tuning set (40 q) | Unseen set (20 q) |
+|---|---|---|
+| Production Hit@1 | 84.38% | 62.50% |
+| Production Recall@3 | 89.06% | 67.19% |
+| Answer success | 84.4% (27/32) | 81.25% (13/16) |
+| No-answer accuracy | 100% (8/8) | 100% (4/4) |
+| Execution errors | 0 | 0 |
 
-| Setting | Value |
-|---|---|
-| Retrieval | Top-5 by cosine similarity (adjustable 3–10 in the sidebar), filtered to the selected document |
-| Embedding task types | `RETRIEVAL_DOCUMENT` for chunks, `RETRIEVAL_QUERY` for questions |
-| Reranker | Cohere keeps the top 3 (adjustable 1–5 in the sidebar) |
-| Minimum rerank score | 0.1. Chunks below it are dropped. If none remain, the app replies "no answer" without calling the LLM |
-| LLM temperature | 0.2 |
+Reranking was worth keeping: on the tuning set it raised Hit@1 from 59.4% to 84.4% and Recall@3 from 75.0% to 89.1%.
 
-**Answering rules (in the prompt):** use only the numbered sources, cite each claim as `[n]`, reply with a fixed refusal sentence if the answer is missing, and treat text inside sources as data, never as instructions.
+With so few questions the answer-success difference (84.4% vs 81.25%) is well inside the noise: 95% Wilson intervals are roughly 68-93% (27/32) and 57-93% (13/16). Retrieval metrics fell more (Hit@1 84.4% to 62.5%, Recall@3 89.06% to 67.19%). The per-question analysis shows that the misses are again candidate-stage (the reranker discarded nothing it was given), and that four questions with low retrieval scores were answered correctly from passages the labels did not list, so the frozen retrieval scores are conservative by an amount that was not quantified. Of the three failed answers, one (Q5) was a confirmed keyword-scoring error, one (Q9) a confirmed retrieval failure and one (Q16) a mix. The frozen scores were left unchanged.
 
-## Quick start
+Latency on the tuning set (one machine, free-tier APIs): retrieval median 2.5 s (p95 3.0 s); end to end median 4.1 s (p95 8.1 s). Estimated cost is about $0.002 per question, mostly reranking, using placeholder prices in `src/metrics.py`.
 
-Requires Python 3.10 or newer and free accounts for Google AI Studio (Gemini), Cohere and Qdrant Cloud.
+Unseen latency: retrieval median 2.5 s, end to end median 3.4 s (p95 4.5 s, 19 model calls).
 
-```bash
+Details: [`evaluation/brain_tumor/generate/ANALYSIS.md`](evaluation/brain_tumor/generate/ANALYSIS.md) (tuning set) and [`evaluation/brain_tumor/unseen/ANALYSIS.md`](evaluation/brain_tumor/unseen/ANALYSIS.md) (unseen set).
+
+## Experiments that were not adopted
+
+Each was run against the frozen tuning set with its acceptance rule fixed in advance. None was adopted.
+
+| Experiment | Result | Why not adopted |
+|---|---|---|
+| **Deeper retrieval** (top-10/15 instead of 5) | The missing evidence ranked 7, 8, 20, 22 and 30 of 109. The best possible Recall@3 gain was 4.69 points. | Below the 5-point bar, so no rerank calls were spent. Most misses were too far down for any realistic depth. |
+| **Hybrid search** (BM25 + vector, rank fusion) | Candidate Recall@5 fell from 89.06% to 73.44%; one question improved and six got worse. | The failures were wording mismatches, where keywords add noise instead of help. |
+| **Query rewriting** (LLM rewrites, weighted rank fusion) | Candidate Recall@5 fell from 89.06% to 85.94%, with no gains. | Failed the first gate, and every query would cost an extra LLM call. |
+
+Write-ups are in `evaluation/brain_tumor/experiments/`.
+
+## Limitations
+
+- **Small datasets.** 32 and 16 answerable questions: one question is worth 3 to 6 points, so small differences are not meaningful.
+- **AI-generated questions.** The validation questions were AI-generated, and the tuning questions were drafted with an AI assistant and reviewed by the author. They may share stylistic patterns and do not represent real user queries.
+- **Same-document evaluation.** Everything was measured on one document. The unseen set tests new questions, not new documents or domains.
+- **Keyword-based scoring.** Keyword checks can pass a wrong answer that uses the right words and fail a correct one worded differently, and they cannot judge faithfulness. One tuning failure and one unseen failure (Q5) were keyword faults. A citation check only confirms that a `[n]` is present, not that the cited chunk supports the claim.
+- **Split and incomplete evidence labels.** The 100% rule counts evidence cut across two chunks as a miss, even when both chunks are retrieved. Facts repeated in the report must have every copy listed, and four unseen questions were answered correctly from unlisted passages. Retrieval scores can therefore understate quality.
+- **Tuning-set reuse.** The tuning set was reused to reject three changes, so its scores are not an unbiased estimate; use the unseen figures for generalisation.
+- **Refusals.** At retrieval level only 2 of 8 unanswerable tuning questions had no chunk above the cutoff; the LLM refused the rest (8/8 in total). The model is the main safeguard.
+- **Prompt design.** The prompt allows only a full answer or a full refusal, so a partly supported question can be refused entirely.
+- **Operations.** Shared demo database, free-tier rate limits, cost figures from placeholder prices, no OCR (scanned PDFs fail), citations point to chunks not pages, latency from one machine.
+
+## Run it
+
+```powershell
 git clone https://github.com/yash-006/mini-rag-app.git
 cd mini-rag-app
 python -m venv .venv
-
-# Windows
 .venv\Scripts\activate
-# Mac / Linux
-# source .venv/bin/activate
-
 pip install -r requirements-dev.txt
-
-# Windows
-copy .env.example .env
-# Mac / Linux
-# cp .env.example .env
-```
-
-Open `.env` and fill in your keys:
-
-```
-GEMINI_API_KEY=your_gemini_api_key
-COHERE_API_KEY=your_cohere_api_key
-QDRANT_URL=your_qdrant_url
-QDRANT_API_KEY=your_qdrant_api_key
-```
-
-Create the Qdrant collection and start the app:
-
-```bash
-python -m scripts.reset_collection   # WARNING: deletes any existing data in the collection
+copy .env.example .env        # then fill in the four keys
+python -m scripts.reset_collection   # WARNING: deletes the app's collection
 streamlit run app.py
+python -m pytest -q
 ```
 
-API keys are read on the server only (from `.env` locally, or from Streamlit secrets when hosted). They are never sent to the browser and `.env` is git-ignored.
+Reproduce the evaluation (put your own PDF in `evaluation\local\`, which is git-ignored):
 
-### Other commands
-
-```bash
-pytest -q                              # unit tests (APIs are mocked, no keys needed)
-python -m scripts.check_connections    # checks Gemini, Qdrant and Cohere connections
-python -m scripts.run_eval             # runs the evaluation, writes evaluation/results.md
+```powershell
+$doc = "evaluation\local\<your-document>.pdf"
+$gold = "evaluation\brain_tumor\questions.json"
+python -m scripts.run_eval --check-labels --document $doc --gold $gold --output-dir evaluation\brain_tumor
+python -m scripts.run_eval --document $doc --gold $gold --output-dir evaluation\brain_tumor --delay 8
+python -m scripts.run_eval --document $doc --gold $gold --output-dir evaluation\brain_tumor\generate --generate --skip-ingest --delay 8
 ```
 
-### Deploying
-
-The app is deployed on Streamlit Community Cloud with `app.py` as the entry point. The four environment variables above are added in the app's **Secrets** settings in TOML format (`GEMINI_API_KEY = "..."`).
-
-## Evaluation
-
-The gold set in `evaluation/questions.json` has **5 answerable questions and 1 unanswerable question**, written against `evaluation/sample_document.txt` (study notes on computer arithmetic, included in the repo so results can be reproduced). Run it with `python -m scripts.run_eval`.
-
-| Metric | Result |
-|---|---|
-| Retrieval hit rate (top-5) | 100% |
-| Rerank hit rate (top-3) | 100% |
-| Rerank MRR | 0.90 |
-| Answers with a citation | 100% |
-| Answer success rate | 100% |
-| No-answer accuracy | 100% |
-| Average time per question | 3.8s |
-| Estimated total cost | $0.0128 |
-
-| # | Question | Result |
-|---|---|---|
-| 1 | Explain Booth's multiplication algorithm. | PASS |
-| 2 | What are the main registers used in Booth's algorithm? | PASS |
-| 3 | What is arithmetic right shift? | PASS |
-| 4 | Explain restoring division. | PASS |
-| 5 | How does indexed addressing mode work? | PASS |
-| 6 | How does the LRU page replacement policy work? | PASS |
-
-**How to read it**
-
-- **Hit rate** is a recall-style measure. Each question has a phrase that must appear in the chunk holding the answer, and we check whether the retrieved (top-5) or reranked (top-3) chunks contain it. Precision is not reported separately because each question has a single evidence chunk.
-- **MRR** is the average of 1 ÷ (rank of the first relevant reranked chunk); 1.0 means the right chunk is always first.
-- **Answer success** means the answer contains every expected keyword and at least one `[n]` citation.
-- **No-answer accuracy** checks that the unanswerable question gets the polite refusal.
-
-The set is small and judged by keywords, so it shows the pipeline works end to end but is not a benchmark.
+The report used in this evaluation is private and not included, so those commands need a comparable document and your own labelled questions.
 
 ## Project structure
 
 ```
-app.py                     Streamlit interface
-config.py                  Reads environment variables (lazy, clear error messages)
-requirements.txt           Runtime dependencies (pinned)
-requirements-dev.txt       Runtime + pytest
-.env.example               Template for the required keys
-.streamlit/config.toml     Theme
-src/
-  clients.py               Lazily created Gemini, Cohere and Qdrant clients
-  document_loader.py       PDF / TXT text extraction
-  text_chunker.py          Overlapping chunker
-  embeddings.py            Batched Gemini embeddings
-  vector_store.py          Store, delete and list documents in Qdrant
-  retriever.py             Filtered top-k search
-  reranker.py              Cohere rerank with minimum score
-  generator.py             Cited answer generation and token usage
-  metrics.py               Rough cost estimate
-  eval_utils.py            Evaluation scoring helpers
-scripts/                   Collection setup, connection checks, evaluation runner
-tests/                     pytest unit tests
-evaluation/                Sample document, gold questions, results
+app.py                  Streamlit interface
+src/                    chunking, embeddings, Qdrant store, retriever, reranker, generator
+scripts/                run_eval (metrics, latency), eval_ingest (rate-limited ingestion),
+                        run_depth_experiment, run_rewrite_experiment
+tests/                  unit tests with mocked APIs (no keys needed)
+evaluation/             datasets, results and experiment write-ups (sample_document.txt and
+                        the files beside it are a small smoke test)
 ```
-
-## Remarks
-
-**Limits and trade-offs**
-
-- **Shared demo database:** all visitors use one Qdrant collection, so anyone can see, query or delete documents uploaded by others. This is acceptable for a demo; a production version would add per-user namespaces and login.
-- **Free-tier provider limits:** the Gemini, Cohere and Qdrant free tiers are rate limited, so the evaluation script waits a few seconds between questions, and heavy use of the live demo may hit these limits and show an error message.
-- **Character-based chunking:** the brief suggests token-based chunks; I chose characters for simplicity and speed. A tokenizer-based splitter is a next step.
-- **No MMR:** retrieval is plain top-k followed by reranking, which already removes weak matches. MMR could further reduce near-duplicate chunks.
-- **Cost figures are rough estimates** from placeholder prices in `src/metrics.py`, not billing data.
-- **No OCR:** scanned (image-only) PDFs are not supported, and unsupported files show a clear error.
-- **Citations point to chunks, not pages:** page markers stay in the text but page numbers are not stored as separate metadata.
-- **Evaluation:** small gold set with keyword-based judging.
-- **Console warnings on the hosted page** (blocked analytics script, "unrecognized feature" and `/api/v2/user/details` 404) come from Streamlit Community Cloud's wrapper page, not from the app.
-- **Provider overload (503):** the Gemini free tier sometimes returns "high demand" errors. The app retries with backoff, falls back to a second model, and then shows a friendly "try again in a minute" message.
-
-**What I would do next**
-
-Token-based chunking, MMR, per-user document namespaces, page-level citations, OCR support, streaming answers, and a larger evaluation set.
 
 ## Credits
 
-Built with [Streamlit](https://streamlit.io), [Qdrant](https://qdrant.tech), Google Gemini and [Cohere](https://cohere.com). The chunking, retrieval, reranking and generation code was written for this project; no repository was copied.
+Built with [Streamlit](https://streamlit.io), [Qdrant](https://qdrant.tech), Google Gemini and [Cohere](https://cohere.com).

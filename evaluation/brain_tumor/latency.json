@@ -1,0 +1,431 @@
+{
+  "generate": false,
+  "summary": {
+    "embedding_s": {
+      "n": 40,
+      "p50": 0.788,
+      "p95": 1.064,
+      "mean": 0.801
+    },
+    "search_s": {
+      "n": 40,
+      "p50": 1.235,
+      "p95": 2.101,
+      "mean": 1.355
+    },
+    "rerank_s": {
+      "n": 40,
+      "p50": 0.55,
+      "p95": 0.697,
+      "mean": 0.56
+    },
+    "retrieval_total_s": {
+      "n": 40,
+      "p50": 2.634,
+      "p95": 3.555,
+      "mean": 2.715
+    }
+  },
+  "per_question": [
+    {
+      "question": "What batch size is used in the input pipeline?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.789,
+      "search_s": 1.215,
+      "rerank_s": 0.503,
+      "retrieval_total_s": 2.507
+    },
+    {
+      "question": "Which random seed is used to split the images into training and validation folders?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.614,
+      "search_s": 1.23,
+      "rerank_s": 0.51,
+      "retrieval_total_s": 2.354
+    },
+    {
+      "question": "What dropout rate is used in the MobileNetV2 classification head?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.745,
+      "search_s": 1.181,
+      "rerank_s": 0.5,
+      "retrieval_total_s": 2.426
+    },
+    {
+      "question": "How many layers of the MobileNetV2 base network are unfrozen for fine-tuning?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.661,
+      "search_s": 1.195,
+      "rerank_s": 0.506,
+      "retrieval_total_s": 2.362
+    },
+    {
+      "question": "What is the recall of the meningioma class for MobileNetV2 on the test set?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.911,
+      "search_s": 1.199,
+      "rerank_s": 0.474,
+      "retrieval_total_s": 2.584
+    },
+    {
+      "question": "Below what highest probability does the application show a warning?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 1.046,
+      "search_s": 1.24,
+      "rerank_s": 0.509,
+      "retrieval_total_s": 2.795
+    },
+    {
+      "question": "Which helpline is given for messages that suggest self-harm?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.999,
+      "search_s": 2.144,
+      "rerank_s": 0.628,
+      "retrieval_total_s": 3.771
+    },
+    {
+      "question": "How many previous messages does the AI model receive?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.787,
+      "search_s": 1.228,
+      "rerank_s": 0.614,
+      "retrieval_total_s": 2.629
+    },
+    {
+      "question": "How many hospitals are listed in the Find Care tab?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.984,
+      "search_s": 1.142,
+      "rerank_s": 0.743,
+      "retrieval_total_s": 2.868
+    },
+    {
+      "question": "What was the lowest validation loss reached during MobileNetV2 training?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.586,
+      "search_s": 1.129,
+      "rerank_s": 0.57,
+      "retrieval_total_s": 2.285
+    },
+    {
+      "question": "Which layer does Grad-CAM use for the fine-tuned MobileNetV2 model?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.625,
+      "search_s": 1.461,
+      "rerank_s": 0.552,
+      "retrieval_total_s": 2.639
+    },
+    {
+      "question": "How long did MobileNetV2 training take in total on the CPU?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.635,
+      "search_s": 1.073,
+      "rerank_s": 0.576,
+      "retrieval_total_s": 2.284
+    },
+    {
+      "question": "Why is it fine to image someone's head again and again while watching a growth?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.628,
+      "search_s": 1.205,
+      "rerank_s": 0.694,
+      "retrieval_total_s": 2.527
+    },
+    {
+      "question": "Why would training on ordinary snapshots help with diagnosing from medical pictures?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.854,
+      "search_s": 1.246,
+      "rerank_s": 0.458,
+      "retrieval_total_s": 2.558
+    },
+    {
+      "question": "Is the coloured overlay enough to trust that the answer is right?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.66,
+      "search_s": 1.291,
+      "rerank_s": 0.551,
+      "retrieval_total_s": 2.501
+    },
+    {
+      "question": "What goes wrong if every weight gets updated together right from the start?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.682,
+      "search_s": 1.227,
+      "rerank_s": 0.505,
+      "retrieval_total_s": 2.414
+    },
+    {
+      "question": "Which diagnosis does the stronger network hand out too freely?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.665,
+      "search_s": 1.437,
+      "rerank_s": 0.551,
+      "retrieval_total_s": 2.653
+    },
+    {
+      "question": "Did the chosen system memorise its practice examples somewhat?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.618,
+      "search_s": 1.168,
+      "rerank_s": 0.482,
+      "retrieval_total_s": 2.268
+    },
+    {
+      "question": "How did the authors discover their homemade model was just repeating one fixed reply?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.971,
+      "search_s": 1.193,
+      "rerank_s": 0.556,
+      "retrieval_total_s": 2.72
+    },
+    {
+      "question": "Does a patient's picture leave the computer when they talk to the helper?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.741,
+      "search_s": 1.425,
+      "rerank_s": 0.549,
+      "retrieval_total_s": 2.714
+    },
+    {
+      "question": "Why could the published scores look rosier than reality, given how the pictures were divided?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 1.007,
+      "search_s": 1.167,
+      "rerank_s": 0.584,
+      "retrieval_total_s": 2.758
+    },
+    {
+      "question": "What happens to the chat helper when there is no web connection?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.559,
+      "search_s": 1.226,
+      "rerank_s": 0.479,
+      "retrieval_total_s": 2.263
+    },
+    {
+      "question": "What did a medical centre have to show to make it into the directory?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 1.248,
+      "search_s": 1.532,
+      "rerank_s": 0.615,
+      "retrieval_total_s": 3.395
+    },
+    {
+      "question": "Why can't a visitor find a number to ring a particular surgeon?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.923,
+      "search_s": 1.501,
+      "rerank_s": 0.533,
+      "retrieval_total_s": 2.956
+    },
+    {
+      "question": "What emergency reply does a seizure message get, and was that safety behaviour confirmed in testing?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.966,
+      "search_s": 1.758,
+      "rerank_s": 0.82,
+      "retrieval_total_s": 3.544
+    },
+    {
+      "question": "At what confidence does the app warn the user, and why is that warning not a full answer to non-MRI uploads?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.616,
+      "search_s": 1.128,
+      "rerank_s": 0.562,
+      "retrieval_total_s": 2.306
+    },
+    {
+      "question": "How strong is the random rotation and zoom, and what caching mistake once stopped augmentation from varying?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.612,
+      "search_s": 1.313,
+      "rerank_s": 0.49,
+      "retrieval_total_s": 2.415
+    },
+    {
+      "question": "How do you switch on the AI assistant when running the project, and what happens if the online call fails?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.929,
+      "search_s": 1.149,
+      "rerank_s": 0.52,
+      "retrieval_total_s": 2.597
+    },
+    {
+      "question": "What input range was MobileNetV2 originally trained on, and what scaling inconsistency was found during development?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.587,
+      "search_s": 2.098,
+      "rerank_s": 0.438,
+      "retrieval_total_s": 3.123
+    },
+    {
+      "question": "Which specialists does the app suggest for a pituitary tumor, and how many test images of other classes were wrongly labelled as that tumor?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.611,
+      "search_s": 1.317,
+      "rerank_s": 0.501,
+      "retrieval_total_s": 2.429
+    },
+    {
+      "question": "Why were the heatmaps not scored numerically, and which network is proposed to make that possible?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.897,
+      "search_s": 1.268,
+      "rerank_s": 0.592,
+      "retrieval_total_s": 2.758
+    },
+    {
+      "question": "Why does the report use macro-averaged scores, and how did test macro F1 change between Run A and Run B?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.906,
+      "search_s": 1.112,
+      "rerank_s": 0.546,
+      "retrieval_total_s": 2.565
+    },
+    {
+      "question": "What sensitivity did human radiologists achieve on the same test images?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.684,
+      "search_s": 1.597,
+      "rerank_s": 0.527,
+      "retrieval_total_s": 2.807
+    },
+    {
+      "question": "What is the name and download link of the public MRI dataset used?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 1.089,
+      "search_s": 1.227,
+      "rerank_s": 0.619,
+      "retrieval_total_s": 2.935
+    },
+    {
+      "question": "What accuracy did EfficientNet reach on this dataset?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.791,
+      "search_s": 1.252,
+      "rerank_s": 0.592,
+      "retrieval_total_s": 2.635
+    },
+    {
+      "question": "What is the area under the ROC curve of the fine-tuned MobileNetV2?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.798,
+      "search_s": 1.224,
+      "rerank_s": 0.655,
+      "retrieval_total_s": 2.677
+    },
+    {
+      "question": "How long does it take to generate one Grad-CAM heatmap?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 1.063,
+      "search_s": 1.352,
+      "rerank_s": 0.534,
+      "retrieval_total_s": 2.949
+    },
+    {
+      "question": "How much RAM and which processor model did the training laptop have?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.979,
+      "search_s": 1.6,
+      "rerank_s": 0.632,
+      "retrieval_total_s": 3.211
+    },
+    {
+      "question": "Which version of TensorFlow was used?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.796,
+      "search_s": 2.352,
+      "rerank_s": 0.646,
+      "retrieval_total_s": 3.795
+    },
+    {
+      "question": "What consultation fee does Sarvodaya Hospital charge?",
+      "status": "ok",
+      "model": null,
+      "thought_tokens": null,
+      "embedding_s": 0.761,
+      "search_s": 1.378,
+      "rerank_s": 0.495,
+      "retrieval_total_s": 2.634
+    }
+  ]
+}

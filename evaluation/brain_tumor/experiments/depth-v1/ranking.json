@@ -1,0 +1,51 @@
+{
+  "missing_at_base_depth": [
+    {
+      "question_number": 17,
+      "question": "Which diagnosis does the stronger network hand out too freely?",
+      "evidence_item": 1,
+      "best_full_rank": 7,
+      "best_full_chunk": 71,
+      "partial_matches_in_pool": []
+    },
+    {
+      "question_number": 18,
+      "question": "Did the chosen system memorise its practice examples somewhat?",
+      "evidence_item": 1,
+      "best_full_rank": 30,
+      "best_full_chunk": 67,
+      "partial_matches_in_pool": []
+    },
+    {
+      "question_number": 28,
+      "question": "How do you switch on the AI assistant when running the project, and what happens if the online call fails?",
+      "evidence_item": 1,
+      "best_full_rank": 8,
+      "best_full_chunk": 106,
+      "partial_matches_in_pool": []
+    },
+    {
+      "question_number": 31,
+      "question": "Why were the heatmaps not scored numerically, and which network is proposed to make that possible?",
+      "evidence_item": 1,
+      "best_full_rank": 20,
+      "best_full_chunk": 81,
+      "partial_matches_in_pool": []
+    },
+    {
+      "question_number": 31,
+      "question": "Why were the heatmaps not scored numerically, and which network is proposed to make that possible?",
+      "evidence_item": 2,
+      "best_full_rank": 22,
+      "best_full_chunk": 94,
+      "partial_matches_in_pool": []
+    }
+  ],
+  "max_recall_gain": {
+    "5": 0.0,
+    "10": 0.0469,
+    "15": 0.0469
+  },
+  "local_vs_qdrant_top5_mismatches": [],
+  "worth_reranking": false
+}

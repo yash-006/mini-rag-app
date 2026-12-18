@@ -1,0 +1,28 @@
+{
+  "experiment": "query-rewrite",
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "Rewrite the question as one to three short search queries for finding passages\nin a technical document. Use formal terminology. If it asks more than one thing,\nwrite one query per part. Do not answer it or add facts. Return a JSON list.",
+  "top_k": 5,
+  "max_rewrites": 3,
+  "rrf_k": 60,
+  "original_weight": 1.0,
+  "rewrites_total_weight": 1.0,
+  "min_gain": 0.05,
+  "max_losses": 1,
+  "data": {
+    "depths": [
+      5
+    ],
+    "top_n": 3,
+    "min_relevance": 0.1,
+    "min_evidence_coverage": 1.0,
+    "chunk_size": 1000,
+    "chunk_overlap": 200,
+    "embedding_model": "gemini-embedding-001",
+    "embedding_dimension": 3072,
+    "rerank_model": "rerank-v5.0-fast",
+    "document_sha256": "f1e3729d37b845dabc6d84ac543a158a62378574da243b69494ce12e3e075a94",
+    "dataset_sha256": "0d1ce1ebe786cf674c1bdcf6592acb07c823da23d3d52a95dc103c043459f058"
+  },
+  "git_commit": "296ab81a01e02375d2465c0b1c47d7b4c537614a"
+}

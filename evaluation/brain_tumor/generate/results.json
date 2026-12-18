@@ -1,0 +1,1557 @@
+{
+  "summary": {
+    "questions": 40,
+    "errors": 0,
+    "success_rate": 1.0,
+    "scored_answerable": 32,
+    "total_answerable": 32,
+    "vector": {
+      "hit@1": 0.59375,
+      "recall@1": 0.4895833333333333,
+      "hit@3": 0.8125,
+      "recall@3": 0.75,
+      "hit@5": 0.90625,
+      "recall@5": 0.890625,
+      "mrr": 0.7145833333333333
+    },
+    "reranked": {
+      "hit@1": 0.84375,
+      "recall@1": 0.7552083333333334,
+      "hit@3": 0.90625,
+      "recall@3": 0.890625,
+      "hit@5": 0.90625,
+      "recall@5": 0.890625,
+      "mrr": 0.8697916666666666
+    },
+    "production": {
+      "hit@1": 0.84375,
+      "recall@1": 0.7552083333333334,
+      "hit@3": 0.90625,
+      "recall@3": 0.890625,
+      "mrr": 0.8697916666666666
+    },
+    "false_refusals": [
+      1,
+      32
+    ],
+    "correct_refusals": [
+      2,
+      8
+    ],
+    "false_refusal_rate": 0.03125,
+    "correct_refusal_rate": 0.25,
+    "generation": {
+      "citation_rate": 0.90625,
+      "answer_success_rate": 0.84375,
+      "no_answer_accuracy": 1.0
+    },
+    "by_category": {
+      "direct": {
+        "questions": 12,
+        "errors": 0,
+        "success_rate": 1.0,
+        "scored_answerable": 12,
+        "total_answerable": 12,
+        "vector": {
+          "hit@1": 0.6666666666666666,
+          "recall@1": 0.6666666666666666,
+          "hit@3": 0.9166666666666666,
+          "recall@3": 0.9166666666666666,
+          "hit@5": 1.0,
+          "recall@5": 1.0,
+          "mrr": 0.7986111111111112
+        },
+        "reranked": {
+          "hit@1": 0.9166666666666666,
+          "recall@1": 0.9166666666666666,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "hit@5": 1.0,
+          "recall@5": 1.0,
+          "mrr": 0.9444444444444445
+        },
+        "production": {
+          "hit@1": 0.9166666666666666,
+          "recall@1": 0.9166666666666666,
+          "hit@3": 1.0,
+          "recall@3": 1.0,
+          "mrr": 0.9444444444444445
+        },
+        "false_refusals": [
+          0,
+          12
+        ],
+        "correct_refusals": [
+          0,
+          0
+        ],
+        "false_refusal_rate": 0.0,
+        "correct_refusal_rate": null,
+        "generation": {
+          "citation_rate": 1.0,
+          "answer_success_rate": 1.0,
+          "no_answer_accuracy": null
+        }
+      },
+      "paraphrased": {
+        "questions": 12,
+        "errors": 0,
+        "success_rate": 1.0,
+        "scored_answerable": 12,
+        "total_answerable": 12,
+        "vector": {
+          "hit@1": 0.3333333333333333,
+          "recall@1": 0.3333333333333333,
+          "hit@3": 0.6666666666666666,
+          "recall@3": 0.6666666666666666,
+          "hit@5": 0.8333333333333334,
+          "recall@5": 0.8333333333333334,
+          "mrr": 0.5236111111111111
+        },
+        "reranked": {
+          "hit@1": 0.8333333333333334,
+          "recall@1": 0.8333333333333334,
+          "hit@3": 0.8333333333333334,
+          "recall@3": 0.8333333333333334,
+          "hit@5": 0.8333333333333334,
+          "recall@5": 0.8333333333333334,
+          "mrr": 0.8333333333333334
+        },
+        "production": {
+          "hit@1": 0.8333333333333334,
+          "recall@1": 0.8333333333333334,
+          "hit@3": 0.8333333333333334,
+          "recall@3": 0.8333333333333334,
+          "mrr": 0.8333333333333334
+        },
+        "false_refusals": [
+          1,
+          12
+        ],
+        "correct_refusals": [
+          0,
+          0
+        ],
+        "false_refusal_rate": 0.08333333333333333,
+        "correct_refusal_rate": null,
+        "generation": {
+          "citation_rate": 0.9166666666666666,
+          "answer_success_rate": 0.75,
+          "no_answer_accuracy": null
+        }
+      },
+      "multi_passage": {
+        "questions": 8,
+        "errors": 0,
+        "success_rate": 1.0,
+        "scored_answerable": 8,
+        "total_answerable": 8,
+        "vector": {
+          "hit@1": 0.875,
+          "recall@1": 0.4583333333333333,
+          "hit@3": 0.875,
+          "recall@3": 0.625,
+          "hit@5": 0.875,
+          "recall@5": 0.8125,
+          "mrr": 0.875
+        },
+        "reranked": {
+          "hit@1": 0.75,
+          "recall@1": 0.3958333333333333,
+          "hit@3": 0.875,
+          "recall@3": 0.8125,
+          "hit@5": 0.875,
+          "recall@5": 0.8125,
+          "mrr": 0.8125
+        },
+        "production": {
+          "hit@1": 0.75,
+          "recall@1": 0.3958333333333333,
+          "hit@3": 0.875,
+          "recall@3": 0.8125,
+          "mrr": 0.8125
+        },
+        "false_refusals": [
+          0,
+          8
+        ],
+        "correct_refusals": [
+          0,
+          0
+        ],
+        "false_refusal_rate": 0.0,
+        "correct_refusal_rate": null,
+        "generation": {
+          "citation_rate": 0.75,
+          "answer_success_rate": 0.75,
+          "no_answer_accuracy": null
+        }
+      },
+      "unanswerable": {
+        "questions": 8,
+        "errors": 0,
+        "success_rate": 1.0,
+        "scored_answerable": 0,
+        "total_answerable": 0,
+        "vector": {},
+        "reranked": {},
+        "production": {},
+        "false_refusals": [
+          0,
+          0
+        ],
+        "correct_refusals": [
+          2,
+          8
+        ],
+        "false_refusal_rate": null,
+        "correct_refusal_rate": 0.25,
+        "generation": {
+          "citation_rate": null,
+          "answer_success_rate": null,
+          "no_answer_accuracy": 1.0
+        }
+      }
+    }
+  },
+  "results": [
+    {
+      "question": "What batch size is used in the input pipeline?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021261,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "The input pipeline uses a batch size of 32 [1][2][3].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "Which random seed is used to split the images into training and validation folders?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002111,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "The fixed random seed used to split the images into training and validation folders is 42 [1][2].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "What dropout rate is used in the MobileNetV2 classification head?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021207,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided document, a dropout rate of 0.3 is used in the MobileNetV2 classification head [1][2].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "How many layers of the MobileNetV2 base network are unfrozen for fine-tuning?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021283,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "The last 40 layers of the MobileNetV2 base network are unfrozen for fine-tuning [1][2][3].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "What is the recall of the meningioma class for MobileNetV2 on the test set?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021474,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.25
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided sources, the recall of the meningioma class for MobileNetV2 (specifically Run B) on the test set is 0.75 [1][2].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "Below what highest probability does the application show a warning?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021069,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "The application shows a warning when the highest probability is below 60% [1][2].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "Which helpline is given for messages that suggest self-harm?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0020845,
+      "chunks_kept": 2,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "For messages that suggest self-harm, the Tele-MANAS helpline (14416) and 112 are provided in a supportive reply [1][2].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "How many previous messages does the AI model receive?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0020493,
+      "chunks_kept": 1,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided source, the AI model receives the last eight messages [1].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "How many hospitals are listed in the Find Care tab?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021078,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.3333333333333333
+      },
+      "reranked": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.3333333333333333
+      },
+      "production": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 0.3333333333333333
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided documents, ten hospitals are listed in the Find Care tab [3].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "What was the lowest validation loss reached during MobileNetV2 training?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021385,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided document, the lowest validation loss reached during MobileNetV2 training (Run B) was 0.3193 at epoch 16 [1].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "Which layer does Grad-CAM use for the fine-tuned MobileNetV2 model?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021294,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "For the fine-tuned MobileNetV2 model, Grad-CAM uses the last convolution output, which is named `out_relu` (7 x 7 x 1280) [1].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "How long did MobileNetV2 training take in total on the CPU?",
+      "category": "direct",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021283,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "* MobileNetV2 took a total of about 12 minutes for its 29 epochs [1].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "Why is it fine to image someone's head again and again while watching a growth?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0020485,
+      "chunks_kept": 1,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "It is safe to repeat MRI imaging because it does not use ionizing radiation [1].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "Why would training on ordinary snapshots help with diagnosing from medical pictures?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021039,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Training on ordinary photographs helps because the early layers of the network learn to detect generic patterns like edges and textures, which remain useful even though everyday photographs look very different from MRI scans [1].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "Is the coloured overlay enough to trust that the answer is right?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021148,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.25
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "No, the maps or overlays do not prove that a prediction is correct [1]. They only allow a person to check whether the model is looking at a sensible region rather than something unrelated, such as a text label or a border [1].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "What goes wrong if every weight gets updated together right from the start?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0020563,
+      "chunks_kept": 1,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.2
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "If the whole network were trained at once right from the start, large errors from the random head would damage the pretrained layers [1].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "Which diagnosis does the stronger network hand out too freely?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002,
+      "chunks_kept": 0,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0
+      },
+      "reranked": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0
+      },
+      "production": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "mrr": 0.0
+      },
+      "answer": "I could not find relevant information in the uploaded document to answer this question.",
+      "has_citation": false,
+      "passed": false
+    },
+    {
+      "question": "Did the chosen system memorise its practice examples somewhat?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002064,
+      "chunks_kept": 1,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0
+      },
+      "reranked": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0
+      },
+      "production": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "mrr": 0.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Yes, the training accuracy rose to about 74%, which indicates that the model seemed to learn during training [1]. However, it performed poorly on validation data, predicting only one class (glioma) for every image [1].",
+      "has_citation": true,
+      "passed": false
+    },
+    {
+      "question": "How did the authors discover their homemade model was just repeating one fixed reply?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002056,
+      "chunks_kept": 1,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided source, the authors discovered that their custom CNN was predicting only one class by looking at the classification report [1].",
+      "has_citation": true,
+      "passed": false
+    },
+    {
+      "question": "Does a patient's picture leave the computer when they talk to the helper?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0020758,
+      "chunks_kept": 2,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.3333333333333333
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "No, the MRI image is never uploaded [1][2].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "Why could the published scores look rosier than reality, given how the pictures were divided?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0020987000000000002,
+      "chunks_kept": 2,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided source, the published scores might look too optimistic (or rosier than reality) because of the image-level split [1]. Specifically:\n* Images were treated independently [1]. \n* If the dataset contains several slices of the same patient or duplicate images across different splits, it was not checked [1].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "What happens to the chat helper when there is no web connection?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021429,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided sources, when there is no web connection (or if no key is configured or an online call fails), the assistant uses an offline fallback mode (Layer 3) [1][2]. In this mode, answers are built from information already present in the application, including:\n* Tumor descriptions\n* Symptoms\n* Management\n* Do's and don'ts\n* The care guide\n* Short answers about Grad-CAM, accuracy, and cancer\n\nThis keeps the assistant usable during a demonstration without requiring internet access or cost [1].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "What did a medical centre have to show to make it into the directory?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0020518,
+      "chunks_kept": 1,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "To make it into the directory, hospitals had to show neurosurgery or brain tumor services on their own web pages [1].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "Why can't a visitor find a number to ring a particular surgeon?",
+      "category": "paraphrased",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021077,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided sources, phone numbers of individual doctors were deliberately left out because they change often and wrong information would be harmful in a medical application [1][2].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "What emergency reply does a seizure message get, and was that safety behaviour confirmed in testing?",
+      "category": "multi_passage",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0020895,
+      "chunks_kept": 2,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided sources:\n\n* A message about a seizure gets the emergency reply to call 112 [1][2]. \n* This safety behavior was confirmed in testing, passing the offline assistant routing test [1].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "At what confidence does the app warn the user, and why is that warning not a full answer to non-MRI uploads?",
+      "category": "multi_passage",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021426,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided sources, here are the details regarding the warning:\n\n* The app shows a warning when the highest probability (confidence) is below 60%, because the image might be unusual or not a brain MRI [1][2].\n* This warning is not a full answer for non-MRI uploads because the model always chooses one of the four classes, even for an image that is not a brain MRI [3]. The low-confidence warning helps, but it does not fully solve this issue [3].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "How strong is the random rotation and zoom, and what caching mistake once stopped augmentation from varying?",
+      "category": "multi_passage",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021462,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 0.6666666666666666,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 0.6666666666666666,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 0.6666666666666666,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided sources:\n\n* **Random rotation:** The factor is set to 0.1, which rotates the image by a small random angle of up to 10% of a full turn [1].\n* **Random zoom:** The factor is set to 0.1, which zooms in or out by up to 10% [1].\n* **Caching mistake:** The cache was placed after the augmentation step, which caused the first augmented version of each image to be stored and reused forever instead of changing in every epoch [1][3].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "How do you switch on the AI assistant when running the project, and what happens if the online call fails?",
+      "category": "multi_passage",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021034,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 0.5,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 0.5,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 0.5,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "I could not find relevant information in the uploaded document to answer this question.",
+      "has_citation": false,
+      "passed": false
+    },
+    {
+      "question": "What input range was MobileNetV2 originally trained on, and what scaling inconsistency was found during development?",
+      "category": "multi_passage",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021298000000000003,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 0.5,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "* MobileNetV2 was originally trained with inputs scaled to the range -1 to 1 [1].\n* The scaling inconsistency found during development was \"Inconsistent scaling,\" where different value ranges were used in different code paths, such as an alternative training script applying model preprocessing on top of the 0-1 scaling [3].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "Which specialists does the app suggest for a pituitary tumor, and how many test images of other classes were wrongly labelled as that tumor?",
+      "category": "multi_passage",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021266,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 0.5,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "For a pituitary tumor, the application suggests the following specialists:\n* A neurosurgeon [2]\n* An endocrinologist [2]\n* An eye doctor for a visual-field check [2]\n\nAbout 15 images from other classes were labelled as a pituitary tumor [1].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "Why were the heatmaps not scored numerically, and which network is proposed to make that possible?",
+      "category": "multi_passage",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021157,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0
+      },
+      "reranked": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0
+      },
+      "production": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "mrr": 0.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "I could not find relevant information in the uploaded document to answer this question.",
+      "has_citation": false,
+      "passed": false
+    },
+    {
+      "question": "Why does the report use macro-averaged scores, and how did test macro F1 change between Run A and Run B?",
+      "category": "multi_passage",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021617,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 0.5,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5
+      },
+      "production": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 0.5
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided document:\n\n* **Why the report uses macro-averaged scores:** Macro average is used because it is the simple average of the per-class scores, which allows small classes to count just as much as large ones [3].\n* **How test macro F1 changed between Run A and Run B:** The test macro F1-score changed from 0.83 in Run A to 0.88 in Run B [1][2].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "What sensitivity did human radiologists achieve on the same test images?",
+      "category": "unanswerable",
+      "expect_no_answer": true,
+      "status": "ok",
+      "cost_usd": 0.002,
+      "chunks_kept": 0,
+      "answer": "I could not find relevant information in the uploaded document to answer this question.",
+      "passed": true
+    },
+    {
+      "question": "What is the name and download link of the public MRI dataset used?",
+      "category": "unanswerable",
+      "expect_no_answer": true,
+      "status": "ok",
+      "cost_usd": 0.0021045,
+      "chunks_kept": 3,
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "I could not find relevant information in the uploaded document to answer this question.",
+      "passed": true
+    },
+    {
+      "question": "What accuracy did EfficientNet reach on this dataset?",
+      "category": "unanswerable",
+      "expect_no_answer": true,
+      "status": "ok",
+      "cost_usd": 0.002,
+      "chunks_kept": 0,
+      "answer": "I could not find relevant information in the uploaded document to answer this question.",
+      "passed": true
+    },
+    {
+      "question": "What is the area under the ROC curve of the fine-tuned MobileNetV2?",
+      "category": "unanswerable",
+      "expect_no_answer": true,
+      "status": "ok",
+      "cost_usd": 0.0021254,
+      "chunks_kept": 3,
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "I could not find relevant information in the uploaded document to answer this question.",
+      "passed": true
+    },
+    {
+      "question": "How long does it take to generate one Grad-CAM heatmap?",
+      "category": "unanswerable",
+      "expect_no_answer": true,
+      "status": "ok",
+      "cost_usd": 0.0021148,
+      "chunks_kept": 3,
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "I could not find relevant information in the uploaded document to answer this question.",
+      "passed": true
+    },
+    {
+      "question": "How much RAM and which processor model did the training laptop have?",
+      "category": "unanswerable",
+      "expect_no_answer": true,
+      "status": "ok",
+      "cost_usd": 0.0020581,
+      "chunks_kept": 1,
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "I could not find relevant information in the uploaded document to answer this question.",
+      "passed": true
+    },
+    {
+      "question": "Which version of TensorFlow was used?",
+      "category": "unanswerable",
+      "expect_no_answer": true,
+      "status": "ok",
+      "cost_usd": 0.0020883,
+      "chunks_kept": 2,
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "I could not find relevant information in the uploaded document to answer this question.",
+      "passed": true
+    },
+    {
+      "question": "What consultation fee does Sarvodaya Hospital charge?",
+      "category": "unanswerable",
+      "expect_no_answer": true,
+      "status": "ok",
+      "cost_usd": 0.0020487,
+      "chunks_kept": 1,
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "I could not find relevant information in the uploaded document to answer this question.",
+      "passed": true
+    }
+  ]
+}

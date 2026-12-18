@@ -1,0 +1,795 @@
+{
+  "summary": {
+    "questions": 20,
+    "errors": 0,
+    "success_rate": 1.0,
+    "scored_answerable": 16,
+    "total_answerable": 16,
+    "vector": {
+      "hit@1": 0.4375,
+      "recall@1": 0.296875,
+      "hit@3": 0.625,
+      "recall@3": 0.546875,
+      "hit@5": 0.75,
+      "recall@5": 0.671875,
+      "mrr": 0.5520833333333334
+    },
+    "reranked": {
+      "hit@1": 0.625,
+      "recall@1": 0.53125,
+      "hit@3": 0.75,
+      "recall@3": 0.671875,
+      "hit@5": 0.75,
+      "recall@5": 0.671875,
+      "mrr": 0.6770833333333334
+    },
+    "production": {
+      "hit@1": 0.625,
+      "recall@1": 0.53125,
+      "hit@3": 0.75,
+      "recall@3": 0.671875,
+      "mrr": 0.6770833333333334
+    },
+    "false_refusals": [
+      0,
+      16
+    ],
+    "correct_refusals": [
+      1,
+      4
+    ],
+    "false_refusal_rate": 0.0,
+    "correct_refusal_rate": 0.25,
+    "generation": {
+      "citation_rate": 0.9375,
+      "answer_success_rate": 0.8125,
+      "no_answer_accuracy": 1.0
+    },
+    "by_category": {
+      "unseen": {
+        "questions": 16,
+        "errors": 0,
+        "success_rate": 1.0,
+        "scored_answerable": 16,
+        "total_answerable": 16,
+        "vector": {
+          "hit@1": 0.4375,
+          "recall@1": 0.296875,
+          "hit@3": 0.625,
+          "recall@3": 0.546875,
+          "hit@5": 0.75,
+          "recall@5": 0.671875,
+          "mrr": 0.5520833333333334
+        },
+        "reranked": {
+          "hit@1": 0.625,
+          "recall@1": 0.53125,
+          "hit@3": 0.75,
+          "recall@3": 0.671875,
+          "hit@5": 0.75,
+          "recall@5": 0.671875,
+          "mrr": 0.6770833333333334
+        },
+        "production": {
+          "hit@1": 0.625,
+          "recall@1": 0.53125,
+          "hit@3": 0.75,
+          "recall@3": 0.671875,
+          "mrr": 0.6770833333333334
+        },
+        "false_refusals": [
+          0,
+          16
+        ],
+        "correct_refusals": [
+          0,
+          0
+        ],
+        "false_refusal_rate": 0.0,
+        "correct_refusal_rate": null,
+        "generation": {
+          "citation_rate": 0.9375,
+          "answer_success_rate": 0.8125,
+          "no_answer_accuracy": null
+        }
+      },
+      "unseen_unanswerable": {
+        "questions": 4,
+        "errors": 0,
+        "success_rate": 1.0,
+        "scored_answerable": 0,
+        "total_answerable": 0,
+        "vector": {},
+        "reranked": {},
+        "production": {},
+        "false_refusals": [
+          0,
+          0
+        ],
+        "correct_refusals": [
+          1,
+          4
+        ],
+        "false_refusal_rate": null,
+        "correct_refusal_rate": 0.25,
+        "generation": {
+          "citation_rate": null,
+          "answer_success_rate": null,
+          "no_answer_accuracy": 1.0
+        }
+      }
+    }
+  },
+  "results": [
+    {
+      "question": "Which four classes can the system assign to a brain MRI image?",
+      "category": "unseen",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021217000000000002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0
+      },
+      "reranked": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0
+      },
+      "production": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "mrr": 0.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "The system can assign the following four classes to a brain MRI image:\n\n* Glioma [1][2]\n* Meningioma [1][2]\n* Pituitary tumor [1][2]\n* No tumor [1][2]",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "How many images were used for training, validation and testing?",
+      "category": "unseen",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021327,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0
+      },
+      "reranked": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0
+      },
+      "production": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "mrr": 0.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided document, the number of images used for training, validation, and testing is as follows:\n\n* **Training:** 1,695 images [1].\n* **Validation:** 502 images [1].\n* **Test:** 246 images [1].\n* **Total:** 2,443 images [1].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "How well did the fine-tuned MobileNetV2 do on images it had never seen during training or model selection?",
+      "category": "unseen",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021951,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.25
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided sources, the final MobileNetV2 model was evaluated on 246 test images that were not used for training or for choosing the best epoch [1]. Its performance included:\n\n* **Overall test accuracy:** 88.21%, with 217 out of 246 images classified correctly [1].\n* **Test macro F1-score:** 0.88 [2].\n* **Per-class F1-scores:** \n  * Glioma: 0.95 [1]\n  * Meningioma: 0.80 [1]\n  * No tumor: 0.88 [1]\n  * Pituitary: 0.88 [1]",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "If the raw data has no validation folder, how is it split, and how is the split kept repeatable?",
+      "category": "unseen",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021532,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided sources, if the raw dataset does not have training and validation folders:\n\n* The images of every class are divided into 80% for the training folder and 20% for the validation folder [1][2].\n* Before this division, the images are shuffled using a fixed random seed (42) [1][2]. \n* Using this fixed random seed ensures that the exact same split is produced every time the script is run [1][2].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "What kinds of random changes are applied to the training images as augmentation?",
+      "category": "unseen",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021432,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided sources, the following random changes are applied to the training images for data augmentation:\n\n* **Random horizontal flip:** A 50% chance to mirror the image left to right [1].\n* **Random rotation:** A factor of 0.1 (up to 10% of a full turn) to rotate the image by a small random angle [1].\n* **Random zoom:** A factor of 0.1 to zoom in or out by up to 10% [1].",
+      "has_citation": true,
+      "passed": false
+    },
+    {
+      "question": "What design trick lets MobileNetV2 get by with far less computation than an ordinary convolution?",
+      "category": "unseen",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021283,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided sources, MobileNetV2 uses the depthwise separable convolution to perform far fewer calculations than a normal convolution [1]. This trick splits a normal convolution into two parts:\n* A light filtering step for each channel [1].\n* A $1 \\times 1$ step that mixes the channels [1].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "What is the reason for leaving the Batch Normalization layers untouched while fine-tuning?",
+      "category": "unseen",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021353,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided documents, the reasons for keeping the Batch Normalization layers frozen during fine-tuning are:\n\n* These layers hold running statistics from ImageNet, and updating them with a tiny learning rate and small batches can disturb them and reduce accuracy [1].\n* Updating them poses a risk of damaging pretrained statistics [2].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "MRI scans are often greyscale, so how can they be fed into a network that was pretrained on colour pictures?",
+      "category": "unseen",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021105,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided document, greyscale MRI images are converted to three channels (RGB) by copying them into three channels, which allows the use of a network pretrained on colour images [1].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "Is there any sign that the fine-tuned MobileNetV2 was overfitting at its best epoch?",
+      "category": "unseen",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021409000000000003,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0
+      },
+      "reranked": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0
+      },
+      "production": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "mrr": 0.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "I could not find relevant information in the uploaded document to answer this question.",
+      "has_citation": false,
+      "passed": false
+    },
+    {
+      "question": "If a scan is classified as having no tumor, should the user take that as an all-clear?",
+      "category": "unseen",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.002089,
+      "chunks_kept": 2,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.25
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 1.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "No, the \"no tumor\" result carries an explicit note stating that it is not an all-clear and that symptoms must still be taken seriously [1].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "What mistake did testing the offline assistant uncover, and how was it fixed?",
+      "category": "unseen",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021293,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided sources, testing the offline assistant uncovered the following mistake and fix:\n\n* **The mistake:** The phrase \"tell me\" was incorrectly treated as a request to explain the result, which caused an unrelated question to be answered with tumor information [1][2].\n* **The fix:** The keyword was removed, so the question now correctly returns the general help message [1][2].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "Which of the two models is quicker at making predictions on a CPU, and by roughly how much?",
+      "category": "unseen",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021441,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.3333333333333333
+      },
+      "reranked": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.3333333333333333
+      },
+      "production": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 0.3333333333333333
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided sources, the custom CNN is quicker at making predictions on a CPU than MobileNetV2 [1][2][3]. \n\n* **Custom CNN:** Processes a batch of 32 images in about 0.2 seconds, which is roughly 6 ms per image [1][3].\n* **MobileNetV2:** Processes a batch of 32 images in about 0.35 seconds, which is roughly 11 ms per image [1][3].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "Which tumor class gave MobileNetV2 the most trouble, and what do the authors suggest doing about it?",
+      "category": "unseen",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021491,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0
+      },
+      "reranked": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.0
+      },
+      "production": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 0.0,
+        "recall@3": 0.0,
+        "mrr": 0.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided sources, the tumor class that gave MobileNetV2 the most trouble is meningioma, as it is missed in about one case out of four [1]. \n\nTo better handle meningioma, the authors suggest the following improvements:\n* Using class weighting [1].\n* Gathering more data for this class [1].\n* Using a model that sees several slices [1].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "Did extending the fine-tuning schedule pay off? Describe how the two runs differed and what happened to test accuracy.",
+      "category": "unseen",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021994000000000002,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 1.0,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Yes, extending the fine-tuning schedule paid off, giving better results in every class [2]. \n\nThe two runs differed in the length of Phase 2 (fine-tuning):\n* **Run A:** Phase 2 lasted 10 epochs [1][3].\n* **Run B:** Phase 2 was allowed to run for up to 20 epochs with early stopping (it stopped after 19 epochs, using the best weights from epoch 16) [3].\n\nRegarding the test accuracy:\n* **Run A** achieved a test accuracy of 84.15% (207/246) [1][2].\n* **Run B** achieved a higher test accuracy of 88.21% (217/246) [1][2].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "When the online AI mode is on, which language models can answer, and what information is kept from them?",
+      "category": "unseen",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021373,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 0.5,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 0.5,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr": 1.0
+      },
+      "production": {
+        "hit@1": 1.0,
+        "recall@1": 0.5,
+        "hit@3": 1.0,
+        "recall@3": 0.5,
+        "mrr": 1.0
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided sources, when the online AI mode is on:\n\n* **Language models that can answer:**\n  * Google Gemini (accessed through the `google-genai` package), which offers a free tier with usage limits [1].\n  * Anthropic Claude, if only a Claude key is set [1].\n\n* **Information kept from the language models:**\n  * The MRI image is never uploaded, and only text is sent to the model [1].",
+      "has_citation": true,
+      "passed": true
+    },
+    {
+      "question": "How do the custom CNN and the MobileNetV2 base compare in size, and how long did each model take to train?",
+      "category": "unseen",
+      "expect_no_answer": false,
+      "status": "ok",
+      "unreachable_evidence": 0,
+      "cost_usd": 0.0021709,
+      "chunks_kept": 3,
+      "vector": {
+        "hit@1": 1.0,
+        "recall@1": 0.25,
+        "hit@3": 1.0,
+        "recall@3": 0.25,
+        "hit@5": 1.0,
+        "recall@5": 0.25,
+        "mrr": 1.0
+      },
+      "reranked": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 0.25,
+        "hit@5": 1.0,
+        "recall@5": 0.25,
+        "mrr": 0.5
+      },
+      "production": {
+        "hit@1": 0.0,
+        "recall@1": 0.0,
+        "hit@3": 1.0,
+        "recall@3": 0.25,
+        "mrr": 0.5
+      },
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "Based on the provided sources, here is how the custom CNN and MobileNetV2 compare in size and training time:\n\n* **Size (Parameters):**\n  * The custom CNN has about 0.11 million parameters [1].\n  * The MobileNetV2 model has about 2.4 million parameters [1].\n\n* **Training Time:**\n  * The custom CNN took about 36 minutes to train (for 37 epochs) [1].\n  * MobileNetV2 took about 12 minutes to train (for 29 epochs) [1].",
+      "has_citation": true,
+      "passed": false
+    },
+    {
+      "question": "How many different patients are represented in the brain MRI dataset?",
+      "category": "unseen_unanswerable",
+      "expect_no_answer": true,
+      "status": "ok",
+      "cost_usd": 0.0021073,
+      "chunks_kept": 3,
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "I could not find relevant information in the uploaded document to answer this question.",
+      "passed": true
+    },
+    {
+      "question": "How much disk space does each of the saved model files take up?",
+      "category": "unseen_unanswerable",
+      "expect_no_answer": true,
+      "status": "ok",
+      "cost_usd": 0.0020521,
+      "chunks_kept": 1,
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "I could not find relevant information in the uploaded document to answer this question.",
+      "passed": true
+    },
+    {
+      "question": "How many people took part in user testing of the web application?",
+      "category": "unseen_unanswerable",
+      "expect_no_answer": true,
+      "status": "ok",
+      "cost_usd": 0.002,
+      "chunks_kept": 0,
+      "answer": "I could not find relevant information in the uploaded document to answer this question.",
+      "passed": true
+    },
+    {
+      "question": "How many seconds does the online AI assistant typically take to reply to a question?",
+      "category": "unseen_unanswerable",
+      "expect_no_answer": true,
+      "status": "ok",
+      "cost_usd": 0.0021021,
+      "chunks_kept": 3,
+      "model": "gemini-3.5-flash-lite",
+      "thought_tokens": 0,
+      "answer": "I could not find relevant information in the uploaded document to answer this question.",
+      "passed": true
+    }
+  ]
+}

@@ -26,8 +26,15 @@ Thumbs.db
 
 # Evaluation cache, local outputs and private documents
 evaluation/**/.eval_cache.json
-evaluation/**/latency.json
 evaluation/**/results_rescored.*
 evaluation/local/
 evaluation/**/label_review.md
 evaluation/**/.embedding_cache.json*
+evaluation/**/.question_embeddings.json*
+evaluation/**/.rerank_cache.json*
+evaluation/**/.rewrite_embeddings.json*
+
+# Streamlit secrets, downloaded patches and any PDF (reports may contain personal data)
+.streamlit/secrets.toml
+*.patch
+*.pdf
