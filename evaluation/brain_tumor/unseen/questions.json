@@ -1,0 +1,356 @@
+[
+  {
+    "category": "unseen",
+    "question": "Which four classes can the system assign to a brain MRI image?",
+    "evidence": [
+      "This project presents a deep learning system that classifies a brain \nMRI image into four classes: glioma, meningioma, pituitary tumor and no tumor."
+    ],
+    "expected_keywords": [
+      [
+        "glioma"
+      ],
+      [
+        "meningioma"
+      ],
+      [
+        "pituitary"
+      ],
+      [
+        "no tumor",
+        "no_tumor",
+        "normal"
+      ]
+    ]
+  },
+  {
+    "category": "unseen",
+    "question": "How many images were used for training, validation and testing?",
+    "evidence": [
+      "The dataset has \n1695 training, 502 validation and 246 test images."
+    ],
+    "expected_keywords": [
+      [
+        "1695",
+        "1,695"
+      ],
+      [
+        "502"
+      ],
+      [
+        "246"
+      ]
+    ]
+  },
+  {
+    "category": "unseen",
+    "question": "How well did the fine-tuned MobileNetV2 do on images it had never seen during training or model selection?",
+    "evidence": [
+      "The final MobileNetV2 model was evaluated on the 246 test images, which were not used for training \nor for choosing the best epoch. The overall test accuracy is 88.21% (217 of 246 images correct)."
+    ],
+    "expected_keywords": [
+      [
+        "88.21",
+        "217 of 246",
+        "217/246"
+      ]
+    ]
+  },
+  {
+    "category": "unseen",
+    "question": "If the raw data has no validation folder, how is it split, and how is the split kept repeatable?",
+    "evidence": [
+      "Otherwise, the images of every class are shuffled with a fixed random seed (42) and \ndivided 80% and 20% into training and validation folders. Using a fixed seed means that the same \nsplit is produced every time the script is run."
+    ],
+    "expected_keywords": [
+      [
+        "80"
+      ],
+      [
+        "20"
+      ],
+      [
+        "seed"
+      ]
+    ]
+  },
+  {
+    "category": "unseen",
+    "question": "What kinds of random changes are applied to the training images as augmentation?",
+    "evidence": [
+      "Random horizontal flip 50% chance Mirrors the image left to right \nRandom rotation factor 0.1 (up to 10% of a full turn) Rotates the image by a small random angle \nRandom zoom factor 0.1 Zooms in or out by up to 10%"
+    ],
+    "expected_keywords": [
+      [
+        "flip",
+        "mirror"
+      ],
+      [
+        "rotat"
+      ],
+      [
+        "zoom"
+      ]
+    ]
+  },
+  {
+    "category": "unseen",
+    "question": "What design trick lets MobileNetV2 get by with far less computation than an ordinary convolution?",
+    "evidence": [
+      "The first is the depthwise separable convolution, which splits a normal \nconvolution into a light filtering step for each channel and a 1 x 1 step that mixes the channels. This \nneeds far fewer calculations than a normal convolution [16]."
+    ],
+    "expected_keywords": [
+      [
+        "depthwise separable",
+        "depthwise-separable"
+      ]
+    ]
+  },
+  {
+    "category": "unseen",
+    "question": "What is the reason for leaving the Batch Normalization layers untouched while fine-tuning?",
+    "evidence": [
+      "During Phase 2 the Batch Normalization layers are kept frozen. These layers hold running \nstatistics from ImageNet, and updating them with a tiny learning rate and small batches can disturb \n\n\n--- Page 18 ---\nBrain Tumor MRI Classification | Echelon Institute of Technology, Faridabad \n11 \nthem and reduce accuracy."
+    ],
+    "expected_keywords": [
+      [
+        "statistics",
+        "running averages"
+      ],
+      [
+        "disturb",
+        "accuracy",
+        "unstable"
+      ]
+    ]
+  },
+  {
+    "category": "unseen",
+    "question": "MRI scans are often greyscale, so how can they be fed into a network that was pretrained on colour pictures?",
+    "evidence": [
+      "Colour mode. The image is converted to three channels (RGB). Greyscale MRI images are \ntherefore copied into three channels, which allows the use of a network pretrained on colour \nimages."
+    ],
+    "expected_keywords": [
+      [
+        "three channels",
+        "3 channels",
+        "RGB"
+      ],
+      [
+        "copied",
+        "copy",
+        "duplicated",
+        "replicated",
+        "converted",
+        "convert"
+      ]
+    ]
+  },
+  {
+    "category": "unseen",
+    "question": "Is there any sign that the fine-tuned MobileNetV2 was overfitting at its best epoch?",
+    "evidence": [
+      "The training accuracy at the best epoch (95.87%) is about seven percentage points above the \nvalidation accuracy (88.84%). This gap shows a moderate degree of overfitting, as expected for a \nnetwork of this size trained on about 1700 images."
+    ],
+    "expected_keywords": [
+      [
+        "moderate",
+        "some",
+        "mild",
+        "slight",
+        "yes"
+      ],
+      [
+        "95.87",
+        "88.84",
+        "seven percentage points",
+        "7 percentage points",
+        "gap"
+      ]
+    ]
+  },
+  {
+    "category": "unseen",
+    "question": "If a scan is classified as having no tumor, should the user take that as an all-clear?",
+    "evidence": [
+      "The \"no tumor\" result carries an explicit note that it is not an all-clear and that symptoms \nmust still be taken seriously."
+    ],
+    "expected_keywords": [
+      [
+        "not an all-clear",
+        "not all-clear",
+        "not an all clear",
+        "should not",
+        "shouldn't"
+      ],
+      [
+        "symptoms"
+      ]
+    ]
+  },
+  {
+    "category": "unseen",
+    "question": "What mistake did testing the offline assistant uncover, and how was it fixed?",
+    "evidence": [
+      "The test also found a small error: the phrase \"tell me\" was \ntreated as a request to explain the result, so an unrelated question was answered with tumor \ninformation.",
+      "The keyword was removed, and the question now returns the general help message."
+    ],
+    "expected_keywords": [
+      [
+        "tell me"
+      ],
+      [
+        "removed",
+        "remove",
+        "deleted"
+      ]
+    ]
+  },
+  {
+    "category": "unseen",
+    "question": "Which of the two models is quicker at making predictions on a CPU, and by roughly how much?",
+    "evidence": [
+      "In the evaluation runs on the \nCPU, MobileNetV2 processed a batch of 32 images in about 0.35 seconds (roughly 11 ms per image) \nand the custom CNN in about 0.2 seconds (roughly 6 ms per image), so the response time for one \nuploaded image is short."
+    ],
+    "expected_keywords": [
+      [
+        "custom CNN"
+      ],
+      [
+        "0.2",
+        "6 ms"
+      ],
+      [
+        "0.35",
+        "11 ms"
+      ]
+    ]
+  },
+  {
+    "category": "unseen",
+    "question": "Which tumor class gave MobileNetV2 the most trouble, and what do the authors suggest doing about it?",
+    "evidence": [
+      "Meningioma is the hardest class. Its recall is 0.75, which means that about 16 of the 63 \nmeningioma images were assigned to another class.",
+      "Better handling of meningioma. Use class weights or focal loss, collect more meningioma \nimages, and use stronger but still realistic augmentation to raise the recall of the weakest \nclass."
+    ],
+    "expected_keywords": [
+      [
+        "meningioma"
+      ],
+      [
+        "class weights",
+        "class weighting",
+        "focal loss",
+        "more meningioma images",
+        "more data",
+        "augmentation"
+      ]
+    ]
+  },
+  {
+    "category": "unseen",
+    "question": "Did extending the fine-tuning schedule pay off? Describe how the two runs differed and what happened to test accuracy.",
+    "evidence": [
+      "In Run A, Phase 2 (fine-tuning) lasted 10 epochs. In \nRun B, Phase 2 was allowed to run for up to 20 epochs, with early stopping, and stopped after 19 \nepochs with the best weights taken from epoch 16.",
+      "Test accuracy 84.15% (207/246) 88.21% (217/246)"
+    ],
+    "expected_keywords": [
+      [
+        "10"
+      ],
+      [
+        "20",
+        "19"
+      ],
+      [
+        "84.15"
+      ],
+      [
+        "88.21"
+      ]
+    ]
+  },
+  {
+    "category": "unseen",
+    "question": "When the online AI mode is on, which language models can answer, and what information is kept from them?",
+    "evidence": [
+      "If an API key is available, the question is sent to a \nlarge language model: Google Gemini through the google-genai package [26], which \noffers a free tier with usage limits, or Anthropic Claude [27] if only a Claude key is set.",
+      "Uploaded images are processed in memory and are never sent to an AI service. In \nAI mode only the typed question and the predicted class are sent, and API keys are kept \noutside the code."
+    ],
+    "expected_keywords": [
+      [
+        "Gemini"
+      ],
+      [
+        "Claude"
+      ],
+      [
+        "image",
+        "images",
+        "MRI"
+      ],
+      [
+        "never sent",
+        "not sent",
+        "never uploaded",
+        "not uploaded",
+        "never shared",
+        "not shared",
+        "isn't sent",
+        "aren't sent",
+        "not transmitted",
+        "never transmitted"
+      ]
+    ]
+  },
+  {
+    "category": "unseen",
+    "question": "How do the custom CNN and the MobileNetV2 base compare in size, and how long did each model take to train?",
+    "evidence": [
+      "Total (trainable 110,724; non-trainable 448)  111,172",
+      "The base network used here has about 2.26 million parameters and is initialised with \nweights learned on ImageNet [9].",
+      "All training was done on a laptop CPU without a graphics card. The MobileNetV2 model needed \nabout 23 to 27 seconds per epoch, which gives a total of about 12 minutes for the 29 epochs run.",
+      "The \ncustom CNN needed about one minute per epoch, because its early layers work on the large 224 x \n224 feature maps, and took about 36 minutes for 37 epochs."
+    ],
+    "expected_keywords": [
+      [
+        "111,172",
+        "111172",
+        "111 thousand",
+        "0.11 million",
+        "110,724"
+      ],
+      [
+        "2.26 million",
+        "2.26M"
+      ],
+      [
+        "12 minutes",
+        "12 min"
+      ],
+      [
+        "36 minutes",
+        "36 min"
+      ]
+    ]
+  },
+  {
+    "category": "unseen_unanswerable",
+    "question": "How many different patients are represented in the brain MRI dataset?",
+    "expect_no_answer": true
+  },
+  {
+    "category": "unseen_unanswerable",
+    "question": "How much disk space does each of the saved model files take up?",
+    "expect_no_answer": true
+  },
+  {
+    "category": "unseen_unanswerable",
+    "question": "How many people took part in user testing of the web application?",
+    "expect_no_answer": true
+  },
+  {
+    "category": "unseen_unanswerable",
+    "question": "How many seconds does the online AI assistant typically take to reply to a question?",
+    "expect_no_answer": true
+  }
+]
